@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "現在：沒有工單在跑",
+    "現在：有 3 張工單正在處理",
     "卡住：沒有",
     "要你做的事：沒有"
   ],
@@ -11,17 +11,17 @@
   "postman": "開啟",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "成功",
-  "lastSuccessfulSync": "2026-11-29 04:22",
+  "lastSuccessfulSync": "2026-11-29 04:23",
   "recentOrderStatusCounts": {
-    "完成": 7,
+    "完成": 4,
     "失敗": 1,
     "需要 Owner": 0,
     "進行中": 0,
     "結果不明": 0
   },
   "agentOrderCounts": {
-    "Claude Code": 758,
-    "Codex": 967,
+    "Claude Code": 759,
+    "Codex": 969,
     "其他": 370
   },
   "usage": {
@@ -30,14 +30,13 @@
       "weeklyRemainingPercent": 75,
       "fiveHourResetsUtc": "2026-11-28T21:56:05Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-11-28T20:22:50Z"
+      "capturedUtc": "2026-11-28T20:23:54Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 56,
+      "fiveHourRemainingPercent": 53,
       "weeklyRemainingPercent": 52,
-      "fiveHourResetsUtc": "2026-11-28T20:39:00Z",
-      "weeklyResetsUtc": "2026-12-04T04:59:00Z",
-      "capturedUtc": "2026-11-28T20:19:04Z"
+      "fiveHourResetsUtc": "2026-11-28T20:40:00Z",
+      "capturedUtc": "2026-11-28T20:24:21Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 3.5414761666666834,
@@ -62,7 +61,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 0,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 14
@@ -89,13 +88,35 @@
         "reviewing": 0,
         "waitingOwner": 20
       }
+    },
+    {
+      "category": "未分類",
+      "shade": "dark",
+      "counts": {
+        "queued": 0,
+        "working": 1,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
+    },
+    {
+      "category": "未分類",
+      "shade": "light",
+      "counts": {
+        "queued": 0,
+        "working": 1,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
     }
   ],
   "gitSync": {
     "pendingCommits": 0,
-    "lastCheckedUtc": "2026-11-28T20:22:32Z"
+    "lastCheckedUtc": "2026-11-28T20:23:32Z"
   },
-  "generatedUtc": "2026-11-28T20:23:15.9625823Z",
-  "sourceSha256": "E1D040E5238993AE3F970881D5D77C63EDDF93945D2820E590769C2747444982",
+  "generatedUtc": "2026-11-28T20:24:45.0395605Z",
+  "sourceSha256": "CCC5AA54E59F7B87479741F964F6A473BA20DD84D38D1D4BA435EFFCF71D3C45",
   "staleAfterMinutes": 30
 }
