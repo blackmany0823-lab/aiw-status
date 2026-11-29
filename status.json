@@ -13,14 +13,14 @@
   "githubSync": "成功",
   "lastSuccessfulSync": "2026-11-29 22:02",
   "recentOrderStatusCounts": {
-    "完成": 4,
-    "失敗": 2,
+    "完成": 5,
+    "失敗": 1,
     "需要 Owner": 0,
     "進行中": 0,
     "結果不明": 0
   },
   "agentOrderCounts": {
-    "Claude Code": 774,
+    "Claude Code": 775,
     "Codex": 989,
     "其他": 371
   },
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 72,
       "fiveHourResetsUtc": "2026-11-29T17:56:42Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-11-29T14:02:25Z"
+      "capturedUtc": "2026-11-29T14:03:30Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 61,
@@ -94,7 +94,7 @@
     "pendingCommits": 0,
     "lastCheckedUtc": "2026-11-29T14:02:37Z"
   },
-  "generatedUtc": "2026-11-29T14:03:26.5048741Z",
-  "sourceSha256": "B16D12EEC07F393F0015FE698A82F7C75825536A26F8F7CF94EF37B640DD523C",
+  "generatedUtc": "2026-11-29T14:04:32.5680338Z",
+  "sourceSha256": "A542F95013701AC678E157BFCC0DF43C172548EE0954B86EB776F5BD1FFF7FE4",
   "staleAfterMinutes": 30
 }
