@@ -11,7 +11,7 @@
   "postman": "開啟",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "成功",
-  "lastSuccessfulSync": "2026-11-29 17:34",
+  "lastSuccessfulSync": "2026-11-29 17:35",
   "recentOrderStatusCounts": {
     "完成": 7,
     "失敗": 1,
@@ -26,22 +26,23 @@
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 99,
+      "fiveHourRemainingPercent": 98,
       "weeklyRemainingPercent": 73,
       "fiveHourResetsUtc": "2026-11-29T12:56:34Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-11-29T09:35:09Z"
+      "capturedUtc": "2026-11-29T09:37:17Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 63,
       "weeklyRemainingPercent": 34,
-      "fiveHourResetsUtc": "2026-11-29T11:40:00Z",
-      "capturedUtc": "2026-11-29T09:31:34Z"
+      "fiveHourResetsUtc": "2026-11-29T11:39:00Z",
+      "weeklyResetsUtc": "2026-12-04T04:59:00Z",
+      "capturedUtc": "2026-11-29T09:36:43Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 3.5414761666666834,
       "monthlyResetsUtc": "2026-12-01T00:00:00Z",
-      "capturedUtc": "2026-11-29T09:32:06Z"
+      "capturedUtc": "2026-11-29T09:37:08Z"
     }
   },
   "projects": [
@@ -92,9 +93,9 @@
   ],
   "gitSync": {
     "pendingCommits": 0,
-    "lastCheckedUtc": "2026-11-29T09:34:43Z"
+    "lastCheckedUtc": "2026-11-29T09:35:58Z"
   },
-  "generatedUtc": "2026-11-29T09:35:26.8732165Z",
-  "sourceSha256": "1E945BE0903DEF7391C050E76643F20803F05C05676C7BD8DFE53258A4626BCD",
+  "generatedUtc": "2026-11-29T09:37:22.1382704Z",
+  "sourceSha256": "7657AE8C621F777E04094B399F21CF9004275B194A5C49BB8292C9883B474010",
   "staleAfterMinutes": 30
 }
