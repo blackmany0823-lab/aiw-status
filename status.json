@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "現在：沒有工單在跑",
+    "現在：有 3 張工單正在處理",
     "卡住：沒有",
     "要你做的事：沒有"
   ],
@@ -13,30 +13,30 @@
   "githubSync": "成功",
   "lastSuccessfulSync": "2026-11-29 12:23",
   "recentOrderStatusCounts": {
-    "完成": 6,
-    "失敗": 2,
+    "完成": 4,
+    "失敗": 1,
     "需要 Owner": 0,
     "進行中": 0,
     "結果不明": 0
   },
   "agentOrderCounts": {
-    "Claude Code": 767,
-    "Codex": 974,
+    "Claude Code": 768,
+    "Codex": 976,
     "其他": 370
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 100,
+      "fiveHourRemainingPercent": 99,
       "weeklyRemainingPercent": 74,
       "fiveHourResetsUtc": "2026-11-29T07:56:20Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-11-29T04:23:18Z"
+      "capturedUtc": "2026-11-29T04:24:21Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 38,
       "weeklyRemainingPercent": 41,
       "fiveHourResetsUtc": "2026-11-29T06:40:00Z",
-      "capturedUtc": "2026-11-29T04:23:06Z"
+      "capturedUtc": "2026-11-29T04:23:52Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 3.5414761666666834,
@@ -50,7 +50,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 0,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -88,13 +88,35 @@
         "reviewing": 0,
         "waitingOwner": 20
       }
+    },
+    {
+      "category": "未分類",
+      "shade": "dark",
+      "counts": {
+        "queued": 0,
+        "working": 1,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
+    },
+    {
+      "category": "未分類",
+      "shade": "light",
+      "counts": {
+        "queued": 0,
+        "working": 1,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
     }
   ],
   "gitSync": {
     "pendingCommits": 1,
     "lastCheckedUtc": "2026-11-29T04:23:10Z"
   },
-  "generatedUtc": "2026-11-29T04:23:47.1854355Z",
-  "sourceSha256": "24BE620C4331553AFAA1718D6E95AC5169B5FB2F943CEEA5ADD2FC2767247086",
+  "generatedUtc": "2026-11-29T04:25:05.6640763Z",
+  "sourceSha256": "B5E5AAC5B01F79F1A185FD0A7AA1B19C6094E24701F8E515472C8EA7112D4C49",
   "staleAfterMinutes": 30
 }
