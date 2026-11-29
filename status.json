@@ -11,17 +11,17 @@
   "postman": "開啟",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "成功",
-  "lastSuccessfulSync": "2026-11-29 10:12",
+  "lastSuccessfulSync": "2026-11-29 10:14",
   "recentOrderStatusCounts": {
-    "完成": 7,
-    "失敗": 0,
+    "完成": 6,
+    "失敗": 1,
     "需要 Owner": 0,
     "進行中": 0,
     "結果不明": 0
   },
   "agentOrderCounts": {
     "Claude Code": 763,
-    "Codex": 973,
+    "Codex": 974,
     "其他": 370
   },
   "usage": {
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 74,
       "fiveHourResetsUtc": "2026-11-29T02:56:09Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-11-29T02:12:45Z"
+      "capturedUtc": "2026-11-29T02:14:54Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 86,
@@ -41,7 +41,7 @@
     "copilot": {
       "monthlyRemainingPercent": 3.5414761666666834,
       "monthlyResetsUtc": "2026-12-01T00:00:00Z",
-      "capturedUtc": "2026-11-29T02:09:44Z"
+      "capturedUtc": "2026-11-29T02:14:45Z"
     }
   },
   "projects": [
@@ -50,7 +50,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 0,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -92,9 +92,9 @@
   ],
   "gitSync": {
     "pendingCommits": 0,
-    "lastCheckedUtc": "2026-11-29T02:12:40Z"
+    "lastCheckedUtc": "2026-11-29T02:14:59Z"
   },
-  "generatedUtc": "2026-11-29T02:12:58.9664846Z",
-  "sourceSha256": "195E545D6E441CA391CF69B3F564F4FF264B0F4E7DD20F1CAD0B27FF5748D9D9",
+  "generatedUtc": "2026-11-29T02:15:33.0565952Z",
+  "sourceSha256": "C684BC6F83F5B554EF79FD325B5FA98207763D952A9789DCF60AA37B9F47D08D",
   "staleAfterMinutes": 30
 }
