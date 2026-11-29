@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "現在：沒有工單在跑",
+    "現在：有 1 張工單正在處理",
     "卡住：沒有",
     "要你做的事：沒有"
   ],
@@ -11,17 +11,17 @@
   "postman": "開啟",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "成功",
-  "lastSuccessfulSync": "2026-11-30 01:38",
+  "lastSuccessfulSync": "2026-11-30 01:40",
   "recentOrderStatusCounts": {
     "完成": 3,
-    "失敗": 5,
+    "失敗": 4,
     "需要 Owner": 0,
     "進行中": 0,
     "結果不明": 0
   },
   "agentOrderCounts": {
     "Claude Code": 781,
-    "Codex": 993,
+    "Codex": 994,
     "其他": 371
   },
   "usage": {
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 70,
       "fiveHourResetsUtc": "2026-11-29T17:56:42Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-11-29T17:40:40Z"
+      "capturedUtc": "2026-11-29T17:41:43Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 100,
@@ -90,10 +90,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 1,
-    "lastCheckedUtc": "2026-11-29T17:40:35Z"
+    "pendingCommits": 0,
+    "lastCheckedUtc": "2026-11-29T17:42:35Z"
   },
-  "generatedUtc": "2026-11-29T17:40:44.2351362Z",
-  "sourceSha256": "6A972423313A196E9D8B01ED288666D2823556636CE4A82A1C8FC9FFF577E033",
+  "generatedUtc": "2026-11-29T17:42:37.9032966Z",
+  "sourceSha256": "A96669591E545C74FA7AFFA392DEC89981194556DB87C8E28EF35D8C034F2BA3",
   "staleAfterMinutes": 30
 }
