@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "現在：有 1 張工單正在處理",
+    "現在：沒有工單在跑",
     "卡住：沒有",
     "要你做的事：沒有"
   ],
@@ -11,9 +11,9 @@
   "postman": "開啟",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "成功",
-  "lastSuccessfulSync": "2026-11-29 08:24",
+  "lastSuccessfulSync": "2026-11-29 08:25",
   "recentOrderStatusCounts": {
-    "完成": 7,
+    "完成": 8,
     "失敗": 0,
     "需要 Owner": 0,
     "進行中": 0,
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 75,
       "fiveHourResetsUtc": "2026-11-29T02:56:09Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-11-29T00:24:27Z"
+      "capturedUtc": "2026-11-29T00:25:31Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 76,
@@ -51,7 +51,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -92,10 +92,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-11-29T00:24:33Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-11-29T00:25:38Z"
   },
-  "generatedUtc": "2026-11-29T00:24:52.2647609Z",
-  "sourceSha256": "AE7C1E5FCEEF335BD7E0F27E0C3421D4F8FDBBE90417331F9C89DA33C3DB65B2",
+  "generatedUtc": "2026-11-29T00:25:59.9659805Z",
+  "sourceSha256": "96C7E61B63C6BBE25DEB9C3645A5ECA6CC23354D76881DA5590B4352F6ABBD8D",
   "staleAfterMinutes": 30
 }
