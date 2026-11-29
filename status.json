@@ -11,7 +11,7 @@
   "postman": "開啟",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "成功",
-  "lastSuccessfulSync": "2026-11-29 10:24",
+  "lastSuccessfulSync": "2026-11-29 10:27",
   "recentOrderStatusCounts": {
     "完成": 5,
     "失敗": 2,
@@ -20,7 +20,7 @@
     "結果不明": 0
   },
   "agentOrderCounts": {
-    "Claude Code": 764,
+    "Claude Code": 765,
     "Codex": 974,
     "其他": 370
   },
@@ -30,18 +30,18 @@
       "weeklyRemainingPercent": 74,
       "fiveHourResetsUtc": "2026-11-29T02:56:09Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-11-29T02:27:27Z"
+      "capturedUtc": "2026-11-29T02:29:34Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 79,
-      "weeklyRemainingPercent": 45,
+      "fiveHourRemainingPercent": 73,
+      "weeklyRemainingPercent": 44,
       "fiveHourResetsUtc": "2026-11-29T06:40:00Z",
-      "capturedUtc": "2026-11-29T02:24:18Z"
+      "capturedUtc": "2026-11-29T02:29:30Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 3.5414761666666834,
       "monthlyResetsUtc": "2026-12-01T00:00:00Z",
-      "capturedUtc": "2026-11-29T02:24:47Z"
+      "capturedUtc": "2026-11-29T02:29:48Z"
     }
   },
   "projects": [
@@ -50,7 +50,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 0,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -61,7 +61,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 14
@@ -92,9 +92,9 @@
   ],
   "gitSync": {
     "pendingCommits": 1,
-    "lastCheckedUtc": "2026-11-29T02:27:24Z"
+    "lastCheckedUtc": "2026-11-29T02:27:43Z"
   },
-  "generatedUtc": "2026-11-29T02:27:39.9738523Z",
-  "sourceSha256": "C9C67CA545FA75D3E3E9E08433DBEBA41CC386308620F3C515C302066E3CD9F2",
+  "generatedUtc": "2026-11-29T02:30:02.4414035Z",
+  "sourceSha256": "EEBDBED335BDE639733CB4F17BFDA80EFC7E27DCCED7A05DC616643957945E4C",
   "staleAfterMinutes": 30
 }
