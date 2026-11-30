@@ -11,7 +11,7 @@
   "postman": "開啟",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "成功",
-  "lastSuccessfulSync": "2026-11-30 17:06",
+  "lastSuccessfulSync": "2026-11-30 17:08",
   "recentOrderStatusCounts": {
     "完成": 4,
     "失敗": 2,
@@ -20,7 +20,7 @@
     "結果不明": 0
   },
   "agentOrderCounts": {
-    "Claude Code": 787,
+    "Claude Code": 788,
     "Codex": 1002,
     "其他": 371
   },
@@ -30,18 +30,18 @@
       "weeklyRemainingPercent": 68,
       "fiveHourResetsUtc": "2026-11-30T13:57:21Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-11-30T09:07:31Z"
+      "capturedUtc": "2026-11-30T09:08:35Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 44,
+      "fiveHourRemainingPercent": 42,
       "weeklyRemainingPercent": 13,
       "fiveHourResetsUtc": "2026-11-30T09:50:00Z",
-      "capturedUtc": "2026-11-30T09:07:39Z"
+      "capturedUtc": "2026-11-30T09:09:00Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 3.5414761666666834,
       "monthlyResetsUtc": "2026-12-01T00:00:00Z",
-      "capturedUtc": "2026-11-30T09:04:08Z"
+      "capturedUtc": "2026-11-30T09:09:11Z"
     }
   },
   "projects": [
@@ -50,7 +50,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -99,13 +99,24 @@
         "reviewing": 0,
         "waitingOwner": 0
       }
+    },
+    {
+      "category": "未分類",
+      "shade": "light",
+      "counts": {
+        "queued": 0,
+        "working": 1,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
     }
   ],
   "gitSync": {
-    "pendingCommits": 1,
-    "lastCheckedUtc": "2026-11-30T09:06:34Z"
+    "pendingCommits": 0,
+    "lastCheckedUtc": "2026-11-30T09:08:33Z"
   },
-  "generatedUtc": "2026-11-30T09:08:25.9246938Z",
-  "sourceSha256": "994F49434DCEBFA94084FB0D099A775B294A95DF833CF92E9F798EDAEE613BC4",
+  "generatedUtc": "2026-11-30T09:09:37.6001128Z",
+  "sourceSha256": "7866D80D04F30B4F781242D54F95BB3152AC01E5003CF7DD663D40527A6B4AD8",
   "staleAfterMinutes": 30
 }
