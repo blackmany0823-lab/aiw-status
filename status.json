@@ -11,7 +11,7 @@
   "postman": "開啟",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "成功",
-  "lastSuccessfulSync": "2026-12-01 05:18",
+  "lastSuccessfulSync": "2026-12-01 05:19",
   "recentOrderStatusCounts": {
     "完成": 3,
     "失敗": 4,
@@ -26,11 +26,11 @@
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 99,
+      "fiveHourRemainingPercent": 98,
       "weeklyRemainingPercent": 66,
       "fiveHourResetsUtc": "2026-11-30T23:57:32Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-11-30T21:19:04Z"
+      "capturedUtc": "2026-11-30T21:20:06Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 100,
@@ -90,10 +90,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 1,
-    "lastCheckedUtc": "2026-11-30T21:18:34Z"
+    "pendingCommits": 0,
+    "lastCheckedUtc": "2026-11-30T21:19:36Z"
   },
-  "generatedUtc": "2026-11-30T21:19:19.5442793Z",
-  "sourceSha256": "896BEFB9C7CE942F260176378119A7ECAE3140B0BABD02B867E6793672F2C436",
+  "generatedUtc": "2026-11-30T21:21:01.4920188Z",
+  "sourceSha256": "A700FD6886F90AB4CB1D5B4F559EE0DE23121E53F9B43D172B61625D86C72A5E",
   "staleAfterMinutes": 30
 }
