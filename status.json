@@ -21,7 +21,7 @@
   },
   "agentOrderCounts": {
     "Claude Code": 787,
-    "Codex": 1001,
+    "Codex": 1002,
     "其他": 371
   },
   "usage": {
@@ -30,18 +30,18 @@
       "weeklyRemainingPercent": 69,
       "fiveHourResetsUtc": "2026-11-30T13:57:21Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-11-30T09:02:07Z"
+      "capturedUtc": "2026-11-30T09:03:13Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 50,
+      "fiveHourRemainingPercent": 49,
       "weeklyRemainingPercent": 14,
       "fiveHourResetsUtc": "2026-11-30T09:50:00Z",
-      "capturedUtc": "2026-11-30T09:02:32Z"
+      "capturedUtc": "2026-11-30T09:03:39Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 3.5414761666666834,
       "monthlyResetsUtc": "2026-12-01T00:00:00Z",
-      "capturedUtc": "2026-11-30T08:59:06Z"
+      "capturedUtc": "2026-11-30T09:04:08Z"
     }
   },
   "projects": [
@@ -91,7 +91,7 @@
     },
     {
       "category": "未分類",
-      "shade": "light",
+      "shade": "dark",
       "counts": {
         "queued": 0,
         "working": 1,
@@ -102,7 +102,7 @@
     },
     {
       "category": "未分類",
-      "shade": "dark",
+      "shade": "light",
       "counts": {
         "queued": 0,
         "working": 1,
@@ -116,7 +116,7 @@
     "pendingCommits": 1,
     "lastCheckedUtc": "2026-11-30T09:02:35Z"
   },
-  "generatedUtc": "2026-11-30T09:03:06.8152725Z",
-  "sourceSha256": "317AA8D97E0B72266830B1AD283AEAC887E06EBC9A49858CE245569A2351B23C",
+  "generatedUtc": "2026-11-30T09:04:13.4067337Z",
+  "sourceSha256": "6A3CA07ED724B2C34EB133581445E49A0438E3406821B33F9F6A2FF6F73CA06C",
   "staleAfterMinutes": 30
 }
