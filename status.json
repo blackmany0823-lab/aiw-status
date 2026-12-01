@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "現在：沒有工單在跑",
+    "現在：有 1 張工單正在處理",
     "卡住：沒有",
     "要你做的事：沒有"
   ],
@@ -14,7 +14,7 @@
   "lastSuccessfulSync": "2026-12-01 08:02",
   "recentOrderStatusCounts": {
     "完成": 4,
-    "失敗": 3,
+    "失敗": 2,
     "需要 Owner": 0,
     "進行中": 0,
     "結果不明": 1
@@ -22,7 +22,7 @@
   "agentOrderCounts": {
     "Claude Code": 793,
     "Codex": 1019,
-    "其他": 373
+    "其他": 374
   },
   "usage": {
     "openai": {
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 66,
       "fiveHourResetsUtc": "2026-12-01T04:57:42Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-12-01T00:02:53Z"
+      "capturedUtc": "2026-12-01T00:04:01Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 100,
@@ -93,7 +93,7 @@
     "pendingCommits": 0,
     "lastCheckedUtc": "2026-12-01T00:02:00Z"
   },
-  "generatedUtc": "2026-12-01T00:03:06.8723961Z",
-  "sourceSha256": "4DCDA8B8CBBFED809BF384CC61B3EC81B39790C6B3BD8E5F5B551F551AC5FBD1",
+  "generatedUtc": "2026-12-01T00:04:19.8354601Z",
+  "sourceSha256": "E8821688A9BE798E4ED4385464846F5B5EA0A428B170F22A88436B18466CFD80",
   "staleAfterMinutes": 30
 }
