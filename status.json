@@ -2,50 +2,51 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "現在：沒有工單在跑",
-    "卡住：沒有",
-    "要你做的事：沒有"
+    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
+    "\u5361\u4F4F\uFF1A\u624B\u6A5F\u7DB2\u9801\u8D85\u904E 30 \u5206\u9418\u6C92\u66F4\u65B0\u3002",
+    "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
-  "programState": "在跑",
-  "autonomousHandoff": "開啟",
-  "postman": "開啟",
+  "programState": "\u5728\u8DD1",
+  "autonomousHandoff": "\u958B\u555F",
+  "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
-  "githubSync": "成功",
-  "lastSuccessfulSync": "2026-12-01 13:28",
+  "githubSync": "\u6210\u529F",
+  "lastSuccessfulSync": "2026-12-01 21:27",
   "recentOrderStatusCounts": {
-    "完成": 6,
-    "失敗": 1,
-    "需要 Owner": 0,
-    "進行中": 0,
-    "結果不明": 1
+    "\u5B8C\u6210": 6,
+    "\u5931\u6557": 2,
+    "\u9700\u8981 Owner": 0,
+    "\u9032\u884C\u4E2D": 0,
+    "\u7D50\u679C\u4E0D\u660E": 0
   },
   "agentOrderCounts": {
-    "Claude Code": 793,
-    "Codex": 1021,
-    "其他": 421
+    "Claude Code": 795,
+    "Codex": 1036,
+    "\u5176\u4ED6": 429
   },
   "usage": {
-    "openai": {
-      "fiveHourRemainingPercent": 100,
-      "weeklyRemainingPercent": 65,
-      "fiveHourResetsUtc": "2026-12-01T09:57:53Z",
-      "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-12-01T05:30:44Z"
-    },
     "claude": {
       "fiveHourRemainingPercent": 100,
-      "weeklyRemainingPercent": 5,
-      "capturedUtc": "2026-12-01T05:04:37Z"
+      "weeklyRemainingPercent": 1,
+      "weeklyResetsUtc": "2026-12-04T04:59:00Z",
+      "capturedUtc": "2026-12-01T13:27:56Z"
+    },
+    "agy": {
+      "fiveHourRemainingPercent": 85,
+      "weeklyRemainingPercent": 87,
+      "fiveHourResetsUtc": "2026-12-01T17:09:26Z",
+      "weeklyResetsUtc": "2026-12-08T07:09:26Z",
+      "capturedUtc": "2026-12-01T13:27:59Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 25.953074,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-01T05:29:49Z"
+      "capturedUtc": "2026-12-01T13:34:00Z"
     }
   },
   "projects": [
     {
-      "category": "未分類",
+      "category": "\u672A\u5206\u985E",
       "shade": "medium",
       "counts": {
         "queued": 0,
@@ -56,7 +57,7 @@
       }
     },
     {
-      "category": "維護",
+      "category": "\u7DAD\u8B77",
       "shade": "medium",
       "counts": {
         "queued": 0,
@@ -67,7 +68,7 @@
       }
     },
     {
-      "category": "專案",
+      "category": "\u5C08\u6848",
       "shade": "medium",
       "counts": {
         "queued": 0,
@@ -78,7 +79,7 @@
       }
     },
     {
-      "category": "Owner要求",
+      "category": "Owner\u8981\u6C42",
       "shade": "medium",
       "counts": {
         "queued": 0,
@@ -90,10 +91,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 1,
-    "lastCheckedUtc": "2026-12-01T05:30:33Z"
+    "pendingCommits": 0,
+    "lastCheckedUtc": "2026-12-01T13:33:34Z"
   },
-  "generatedUtc": "2026-12-01T05:30:51.7067665Z",
-  "sourceSha256": "0FF8293CEA63660CB53B2391B5D754D74034C871F3841D4A9C094C5B809A8479",
+  "generatedUtc": "2026-12-01T13:34:02.2717972Z",
+  "sourceSha256": "F0468361F791240028C704D0D48EAC901ABBD160E91DE4BC5D4D367E9A5772A7",
   "staleAfterMinutes": 30
 }
