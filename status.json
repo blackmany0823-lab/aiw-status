@@ -11,38 +11,40 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-02 00:29",
+  "lastSuccessfulSync": "2026-12-02 00:31",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 4,
+    "\u5B8C\u6210": 2,
     "\u5931\u6557": 0,
-    "\u9700\u8981 Owner": 1,
+    "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
-    "\u7D50\u679C\u4E0D\u660E": 2
+    "\u7D50\u679C\u4E0D\u660E": 5
   },
   "agentOrderCounts": {
     "Claude Code": 795,
-    "Codex": 1040,
-    "\u5176\u4ED6": 445
+    "Codex": 1041,
+    "\u5176\u4ED6": 447
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 71,
+      "fiveHourRemainingPercent": 69,
       "weeklyRemainingPercent": 95,
       "fiveHourResetsUtc": "2026-12-01T19:58:14Z",
       "weeklyResetsUtc": "2026-12-08T12:36:49Z",
-      "capturedUtc": "2026-12-01T16:31:20Z"
+      "capturedUtc": "2026-12-01T16:32:28Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 99,
       "weeklyRemainingPercent": 1,
-      "capturedUtc": "2026-12-01T16:26:07Z"
+      "fiveHourResetsUtc": "2026-12-01T20:59:00Z",
+      "weeklyResetsUtc": "2026-12-04T04:59:00Z",
+      "capturedUtc": "2026-12-01T16:31:48Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 62,
       "weeklyRemainingPercent": 81,
       "fiveHourResetsUtc": "2026-12-01T17:09:26Z",
       "weeklyResetsUtc": "2026-12-08T07:09:26Z",
-      "capturedUtc": "2026-12-01T16:26:06Z"
+      "capturedUtc": "2026-12-01T16:31:34Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 13.829671999999988,
@@ -56,7 +58,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 0,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -97,10 +99,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
+    "pendingCommits": 1,
     "lastCheckedUtc": "2026-12-01T16:31:20Z"
   },
-  "generatedUtc": "2026-12-01T16:31:25.7764692Z",
-  "sourceSha256": "F8D9ACB99FB22EE42F9BC358BCF6F095D5A1191039A4A9B0E0FF5503799C4471",
+  "generatedUtc": "2026-12-01T16:32:35.7807220Z",
+  "sourceSha256": "9C0C11820192EF5869463B67E071B8974F798713068E3B3FD1C9BCC19D769E02",
   "staleAfterMinutes": 30
 }
