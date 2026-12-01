@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "現在：沒有工單在跑",
+    "現在：有 1 張工單正在處理",
     "卡住：沒有",
     "要你做的事：沒有"
   ],
@@ -13,7 +13,7 @@
   "githubSync": "成功",
   "lastSuccessfulSync": "2026-12-01 08:13",
   "recentOrderStatusCounts": {
-    "完成": 6,
+    "完成": 5,
     "失敗": 1,
     "需要 Owner": 0,
     "進行中": 0,
@@ -22,7 +22,7 @@
   "agentOrderCounts": {
     "Claude Code": 793,
     "Codex": 1019,
-    "其他": 378
+    "其他": 379
   },
   "usage": {
     "openai": {
@@ -95,7 +95,7 @@
     "pendingCommits": 1,
     "lastCheckedUtc": "2026-12-01T00:13:28Z"
   },
-  "generatedUtc": "2026-12-01T00:13:52.8711666Z",
-  "sourceSha256": "549F8FDFEE4062FB04316E799536FAC98E677ECF9DC8BEBA3269E6C70A067688",
+  "generatedUtc": "2026-12-01T00:15:02.3822421Z",
+  "sourceSha256": "E14D8D351839B11A958896E419B22D067FB1244EEDBCDDEDA981F1B9B24DF0D2",
   "staleAfterMinutes": 30
 }
