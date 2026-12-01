@@ -11,10 +11,10 @@
   "postman": "開啟",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "成功",
-  "lastSuccessfulSync": "2026-12-01 09:06",
+  "lastSuccessfulSync": "2026-12-01 09:07",
   "recentOrderStatusCounts": {
-    "完成": 5,
-    "失敗": 1,
+    "完成": 4,
+    "失敗": 2,
     "需要 Owner": 0,
     "進行中": 0,
     "結果不明": 1
@@ -22,7 +22,7 @@
   "agentOrderCounts": {
     "Claude Code": 793,
     "Codex": 1020,
-    "其他": 410
+    "其他": 412
   },
   "usage": {
     "openai": {
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 65,
       "fiveHourResetsUtc": "2026-12-01T04:57:42Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-12-01T01:06:24Z"
+      "capturedUtc": "2026-12-01T01:07:28Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 98,
@@ -93,9 +93,9 @@
   ],
   "gitSync": {
     "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-01T01:06:40Z"
+    "lastCheckedUtc": "2026-12-01T01:07:57Z"
   },
-  "generatedUtc": "2026-12-01T01:07:19.3107993Z",
-  "sourceSha256": "B1EC73A88E5580F27C92FFE6AF5CC72D10E54A13698E52B806B63EE203482B04",
+  "generatedUtc": "2026-12-01T01:08:30.3222723Z",
+  "sourceSha256": "F41AFB3F415CCA6F2457B6C3EC38622E82FEF1C8E12A5B68BFCB9F0369EFEC25",
   "staleAfterMinutes": 30
 }
