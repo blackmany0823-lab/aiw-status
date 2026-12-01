@@ -10,19 +10,19 @@
   "autonomousHandoff": "開啟",
   "postman": "開啟",
   "humanGatesPending": "UNKNOWN",
-  "githubSync": "成功",
-  "lastSuccessfulSync": "2026-12-01 08:23",
+  "githubSync": "UNKNOWN",
+  "lastSuccessfulSync": "UNKNOWN",
   "recentOrderStatusCounts": {
-    "完成": 5,
+    "完成": 6,
     "失敗": 0,
     "需要 Owner": 1,
     "進行中": 0,
-    "結果不明": 1
+    "結果不明": 0
   },
   "agentOrderCounts": {
     "Claude Code": 793,
     "Codex": 1019,
-    "其他": 383
+    "其他": 384
   },
   "usage": {
     "openai": {
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 66,
       "fiveHourResetsUtc": "2026-12-01T04:57:42Z",
       "weeklyResetsUtc": "2026-12-01T12:36:44Z",
-      "capturedUtc": "2026-12-01T00:24:35Z"
+      "capturedUtc": "2026-12-01T00:26:45Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 100,
@@ -38,9 +38,9 @@
       "capturedUtc": "2026-12-01T00:24:07Z"
     },
     "copilot": {
-      "monthlyRemainingPercent": 84.45310133333334,
+      "monthlyRemainingPercent": 83.18347133333333,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-01T00:20:38Z"
+      "capturedUtc": "2026-12-01T00:25:39Z"
     }
   },
   "projects": [
@@ -91,9 +91,9 @@
   ],
   "gitSync": {
     "pendingCommits": 1,
-    "lastCheckedUtc": "2026-12-01T00:23:24Z"
+    "lastCheckedUtc": "2026-12-01T00:25:39Z"
   },
-  "generatedUtc": "2026-12-01T00:25:29.7501833Z",
-  "sourceSha256": "800C6F5270B7B709D3B36F7E6551DA8FFE2E6B9F21C42DB07BD9D95C2FB9CCE0",
+  "generatedUtc": "2026-12-01T00:27:01.3850075Z",
+  "sourceSha256": "33278689039C01C454A062535370BF502A9B7D0848DC01C7D27C41FBCF21144E",
   "staleAfterMinutes": 30
 }
