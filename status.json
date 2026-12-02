@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
+    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -13,7 +13,7 @@
   "githubSync": "\u6210\u529F",
   "lastSuccessfulSync": "2026-12-03 00:06",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 4,
+    "\u5B8C\u6210": 3,
     "\u5931\u6557": 4,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -22,7 +22,7 @@
   "agentOrderCounts": {
     "Claude Code": 795,
     "Codex": 1052,
-    "\u5176\u4ED6": 481
+    "\u5176\u4ED6": 482
   },
   "usage": {
     "openai": {
@@ -30,20 +30,20 @@
       "weeklyRemainingPercent": 99,
       "fiveHourResetsUtc": "2026-12-02T19:58:49Z",
       "weeklyResetsUtc": "2026-12-09T04:58:41Z",
-      "capturedUtc": "2026-12-02T16:06:24Z"
+      "capturedUtc": "2026-12-02T16:07:25Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 1,
       "weeklyResetsUtc": "2026-12-04T04:59:00Z",
-      "capturedUtc": "2026-12-02T16:02:30Z"
+      "capturedUtc": "2026-12-02T16:08:07Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 70,
       "weeklyRemainingPercent": 67,
       "fiveHourResetsUtc": "2026-12-02T17:17:48Z",
       "weeklyResetsUtc": "2026-12-08T07:09:26Z",
-      "capturedUtc": "2026-12-02T16:02:32Z"
+      "capturedUtc": "2026-12-02T16:07:56Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
@@ -98,10 +98,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
+    "pendingCommits": 1,
     "lastCheckedUtc": "2026-12-02T16:06:32Z"
   },
-  "generatedUtc": "2026-12-02T16:06:57.8869807Z",
-  "sourceSha256": "F432553DAE15878D428075B7B539A8B6C14FB6DFEA06CE4A9452C943FB91DB82",
+  "generatedUtc": "2026-12-02T16:08:20.1345231Z",
+  "sourceSha256": "0986B6B6AD5A765322120862ACD780BFD61F3EF33895D7E6EAFB19A06D170808",
   "staleAfterMinutes": 30
 }
