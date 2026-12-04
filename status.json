@@ -14,23 +14,23 @@
   "lastSuccessfulSync": "UNKNOWN",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 3,
-    "\u5931\u6557": 2,
+    "\u5931\u6557": 1,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
-    "\u7D50\u679C\u4E0D\u660E": 2
+    "\u7D50\u679C\u4E0D\u660E": 3
   },
   "agentOrderCounts": {
     "Claude Code": 796,
     "Codex": 1062,
-    "\u5176\u4ED6": 496
+    "\u5176\u4ED6": 497
   },
   "usage": {
     "openai": {
       "fiveHourRemainingPercent": 94,
       "weeklyRemainingPercent": 96,
       "fiveHourResetsUtc": "2026-12-04T18:40:03Z",
-      "weeklyResetsUtc": "2026-12-10T07:39:01Z",
-      "capturedUtc": "2026-12-04T15:37:35Z"
+      "weeklyResetsUtc": "2026-12-10T07:39:00Z",
+      "capturedUtc": "2026-12-04T15:38:36Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 70,
@@ -101,7 +101,7 @@
     "pendingCommits": 10,
     "lastCheckedUtc": "2026-12-04T15:34:28Z"
   },
-  "generatedUtc": "2026-12-04T15:37:48.5981679Z",
-  "sourceSha256": "4C945B8124CA389EFA5C2493FADF913FE84DAB9864614FAC703726458E655DC1",
+  "generatedUtc": "2026-12-04T15:38:55.6921635Z",
+  "sourceSha256": "BD4B31FD5A5D22AB3B28E984EED4C009D645617F1498CA3A13FE39D3E2F3980A",
   "staleAfterMinutes": 30
 }
