@@ -11,7 +11,7 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-05 15:47",
+  "lastSuccessfulSync": "2026-12-05 15:49",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 1,
     "\u5931\u6557": 3,
@@ -26,17 +26,17 @@
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 90,
+      "fiveHourRemainingPercent": 89,
       "weeklyRemainingPercent": 92,
-      "fiveHourResetsUtc": "2026-12-05T09:41:20Z",
-      "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-05T07:47:34Z"
+      "fiveHourResetsUtc": "2026-12-05T09:41:21Z",
+      "weeklyResetsUtc": "2026-12-10T07:39:01Z",
+      "capturedUtc": "2026-12-05T07:48:41Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 29,
+      "fiveHourRemainingPercent": 28,
       "weeklyRemainingPercent": 85,
       "fiveHourResetsUtc": "2026-12-05T08:30:00Z",
-      "capturedUtc": "2026-12-05T07:43:43Z"
+      "capturedUtc": "2026-12-05T07:48:49Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 97,
@@ -48,7 +48,7 @@
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-05T07:43:57Z"
+      "capturedUtc": "2026-12-05T07:48:58Z"
     }
   },
   "projects": [
@@ -101,7 +101,7 @@
       "shade": "dark",
       "counts": {
         "queued": 0,
-        "working": 2,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 0
@@ -109,10 +109,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-05T07:47:15Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-05T07:49:03Z"
   },
-  "generatedUtc": "2026-12-05T07:48:00.6484982Z",
-  "sourceSha256": "F7C4DF3982E3C2CA872AA0A74B46A3D9481331F313997CD2377E497166677CE0",
+  "generatedUtc": "2026-12-05T07:49:51.5692564Z",
+  "sourceSha256": "F1B84A09C7F14198769F14159BEA1440723DF167674BC7B48D1EFAA487A1E4D8",
   "staleAfterMinutes": 30
 }
