@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 3 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6709 2 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -10,10 +10,10 @@
   "autonomousHandoff": "\u958B\u555F",
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
-  "githubSync": "UNKNOWN",
-  "lastSuccessfulSync": "UNKNOWN",
+  "githubSync": "\u6210\u529F",
+  "lastSuccessfulSync": "2026-12-05 12:09",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 3,
+    "\u5B8C\u6210": 4,
     "\u5931\u6557": 2,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -30,21 +30,20 @@
       "weeklyRemainingPercent": 94,
       "fiveHourResetsUtc": "2026-12-05T04:41:08Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-05T04:08:02Z"
+      "capturedUtc": "2026-12-05T04:10:03Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 81,
       "weeklyRemainingPercent": 91,
-      "fiveHourResetsUtc": "2026-12-05T08:29:00Z",
-      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
-      "capturedUtc": "2026-12-05T04:04:16Z"
+      "fiveHourResetsUtc": "2026-12-05T08:30:00Z",
+      "capturedUtc": "2026-12-05T04:09:55Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 67,
-      "fiveHourResetsUtc": "2026-12-05T09:04:08Z",
+      "fiveHourResetsUtc": "2026-12-05T09:09:38Z",
       "weeklyResetsUtc": "2026-12-08T07:09:26Z",
-      "capturedUtc": "2026-12-05T04:04:11Z"
+      "capturedUtc": "2026-12-05T04:09:39Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
@@ -69,7 +68,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 2,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 14
@@ -110,10 +109,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 138,
-    "lastCheckedUtc": "2026-12-05T03:59:30Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-05T04:09:48Z"
   },
-  "generatedUtc": "2026-12-05T04:08:28.9982842Z",
-  "sourceSha256": "116378E67F5C5016C8C6331691C6960E0104A563ECB3B396C233A0B491D08610",
+  "generatedUtc": "2026-12-05T04:10:19.3246654Z",
+  "sourceSha256": "6F7FAE05A36B72CBF5246911820ED8E46D2BC4D3D96409FEFE1EAC5B1FD99127",
   "staleAfterMinutes": 30
 }
