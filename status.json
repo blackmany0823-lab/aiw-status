@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 3 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6709 2 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -11,10 +11,10 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-05 23:49",
+  "lastSuccessfulSync": "2026-12-05 23:51",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 2,
-    "\u5931\u6557": 3,
+    "\u5931\u6557": 4,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
     "\u7D50\u679C\u4E0D\u660E": 1
@@ -30,25 +30,25 @@
       "weeklyRemainingPercent": 89,
       "fiveHourResetsUtc": "2026-12-05T19:42:27Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-05T15:49:59Z"
+      "capturedUtc": "2026-12-05T15:52:07Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 79,
       "weeklyRemainingPercent": 78,
       "fiveHourResetsUtc": "2026-12-05T18:30:00Z",
-      "capturedUtc": "2026-12-05T15:49:46Z"
+      "capturedUtc": "2026-12-05T15:52:09Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
-      "weeklyRemainingPercent": 65,
-      "fiveHourResetsUtc": "2026-12-05T20:45:11Z",
+      "weeklyRemainingPercent": 66,
+      "fiveHourResetsUtc": "2026-12-05T20:51:59Z",
       "weeklyResetsUtc": "2026-12-08T07:09:26Z",
-      "capturedUtc": "2026-12-05T15:45:12Z"
+      "capturedUtc": "2026-12-05T15:52:00Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-05T15:46:27Z"
+      "capturedUtc": "2026-12-05T15:51:29Z"
     }
   },
   "projects": [
@@ -57,7 +57,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -109,10 +109,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 1,
-    "lastCheckedUtc": "2026-12-05T15:49:21Z"
+    "pendingCommits": 0,
+    "lastCheckedUtc": "2026-12-05T15:51:12Z"
   },
-  "generatedUtc": "2026-12-05T15:50:40.4311030Z",
-  "sourceSha256": "8F89C51B2524A884DFA6C96A41984A90F6DC5CDE8AA9D159F8FBCBB14CBE17AB",
+  "generatedUtc": "2026-12-05T15:52:44.7546168Z",
+  "sourceSha256": "E3A4E2A9E63B145ED07B60F9A6E47B5672611E8B0781889F0B4F8A681C0D6104",
   "staleAfterMinutes": 30
 }
