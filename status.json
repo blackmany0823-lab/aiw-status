@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6709 3 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -11,17 +11,17 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-05 13:44",
+  "lastSuccessfulSync": "2026-12-05 13:47",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 5,
-    "\u5931\u6557": 2,
+    "\u5B8C\u6210": 4,
+    "\u5931\u6557": 1,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
     "\u7D50\u679C\u4E0D\u660E": 0
   },
   "agentOrderCounts": {
     "Claude Code": 805,
-    "Codex": 1074,
+    "Codex": 1076,
     "\u5176\u4ED6": 500
   },
   "usage": {
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 93,
       "fiveHourResetsUtc": "2026-12-05T09:41:20Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-05T05:46:09Z"
+      "capturedUtc": "2026-12-05T05:47:12Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 41,
@@ -102,6 +102,17 @@
       "shade": "light",
       "counts": {
         "queued": 0,
+        "working": 2,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
+    },
+    {
+      "category": "\u7DAD\u8B77",
+      "shade": "dark",
+      "counts": {
+        "queued": 0,
         "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
@@ -110,10 +121,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 1,
-    "lastCheckedUtc": "2026-12-05T05:46:41Z"
+    "pendingCommits": 0,
+    "lastCheckedUtc": "2026-12-05T05:47:45Z"
   },
-  "generatedUtc": "2026-12-05T05:46:51.5480995Z",
-  "sourceSha256": "33357891066B2850C22F9D269C086DF6DED6656E75B2488DDAAA80D78801B4A0",
+  "generatedUtc": "2026-12-05T05:47:54.0147087Z",
+  "sourceSha256": "FD057FB761B4FB06FCF83B6E7E4BC8E02729E18D48AECB97B8C5E04A973CC083",
   "staleAfterMinutes": 30
 }
