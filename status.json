@@ -11,7 +11,7 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-05 16:10",
+  "lastSuccessfulSync": "2026-12-05 16:13",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 1,
     "\u5931\u6557": 4,
@@ -21,16 +21,16 @@
   },
   "agentOrderCounts": {
     "Claude Code": 807,
-    "Codex": 1086,
+    "Codex": 1087,
     "\u5176\u4ED6": 502
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 87,
+      "fiveHourRemainingPercent": 86,
       "weeklyRemainingPercent": 92,
-      "fiveHourResetsUtc": "2026-12-05T09:41:20Z",
-      "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-05T08:11:47Z"
+      "fiveHourResetsUtc": "2026-12-05T09:41:21Z",
+      "weeklyResetsUtc": "2026-12-10T07:39:01Z",
+      "capturedUtc": "2026-12-05T08:15:00Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 19,
@@ -49,7 +49,7 @@
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-05T08:09:03Z"
+      "capturedUtc": "2026-12-05T08:14:05Z"
     }
   },
   "projects": [
@@ -102,18 +102,7 @@
       "shade": "light",
       "counts": {
         "queued": 0,
-        "working": 1,
-        "waitingReview": 0,
-        "reviewing": 0,
-        "waitingOwner": 0
-      }
-    },
-    {
-      "category": "\u7DAD\u8B77",
-      "shade": "dark",
-      "counts": {
-        "queued": 0,
-        "working": 1,
+        "working": 2,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 0
@@ -121,10 +110,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 1,
-    "lastCheckedUtc": "2026-12-05T08:10:37Z"
+    "pendingCommits": 0,
+    "lastCheckedUtc": "2026-12-05T08:13:36Z"
   },
-  "generatedUtc": "2026-12-05T08:12:30.2637974Z",
-  "sourceSha256": "85321766F4D422C9FDB3C9E4B70136E2C4D4F960D5BE95F90BA31B3AC3982A29",
+  "generatedUtc": "2026-12-05T08:15:11.5876816Z",
+  "sourceSha256": "10C43DBC95863ED5A9182A12E2C7B0302F05CDB3EAF423F4150C389D973EDB18",
   "staleAfterMinutes": 30
 }
