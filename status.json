@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
+    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -11,18 +11,18 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-06 01:01",
+  "lastSuccessfulSync": "2026-12-06 01:03",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 3,
     "\u5931\u6557": 3,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
-    "\u7D50\u679C\u4E0D\u660E": 2
+    "\u7D50\u679C\u4E0D\u660E": 1
   },
   "agentOrderCounts": {
     "Claude Code": 809,
     "Codex": 1111,
-    "\u5176\u4ED6": 510
+    "\u5176\u4ED6": 511
   },
   "usage": {
     "openai": {
@@ -30,13 +30,14 @@
       "weeklyRemainingPercent": 89,
       "fiveHourResetsUtc": "2026-12-05T19:42:27Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-05T17:01:38Z"
+      "capturedUtc": "2026-12-05T17:03:43Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 73,
       "weeklyRemainingPercent": 77,
-      "fiveHourResetsUtc": "2026-12-05T18:30:00Z",
-      "capturedUtc": "2026-12-05T16:58:12Z"
+      "fiveHourResetsUtc": "2026-12-05T18:29:00Z",
+      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
+      "capturedUtc": "2026-12-05T17:04:12Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
@@ -98,10 +99,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-05T17:01:39Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-05T17:03:35Z"
   },
-  "generatedUtc": "2026-12-05T17:02:02.2517031Z",
-  "sourceSha256": "82C18BD448886C4B0ADC6235F826DF9C5A874368725F32AC16799BB6DD786B3C",
+  "generatedUtc": "2026-12-05T17:04:46.6225013Z",
+  "sourceSha256": "F4BD07352304A6AC637231AE78E47B6AAFF89B3F99ABBEA7069BCFF17328C320",
   "staleAfterMinutes": 30
 }
