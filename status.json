@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
+    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -11,10 +11,10 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-05 14:57",
+  "lastSuccessfulSync": "2026-12-05 14:58",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 2,
-    "\u5931\u6557": 4,
+    "\u5931\u6557": 3,
     "\u9700\u8981 Owner": 1,
     "\u9032\u884C\u4E2D": 0,
     "\u7D50\u679C\u4E0D\u660E": 1
@@ -22,7 +22,7 @@
   "agentOrderCounts": {
     "Claude Code": 805,
     "Codex": 1079,
-    "\u5176\u4ED6": 501
+    "\u5176\u4ED6": 502
   },
   "usage": {
     "openai": {
@@ -30,13 +30,13 @@
       "weeklyRemainingPercent": 93,
       "fiveHourResetsUtc": "2026-12-05T09:41:20Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-05T06:57:37Z"
+      "capturedUtc": "2026-12-05T06:58:38Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 36,
       "weeklyRemainingPercent": 86,
       "fiveHourResetsUtc": "2026-12-05T08:30:00Z",
-      "capturedUtc": "2026-12-05T06:55:55Z"
+      "capturedUtc": "2026-12-05T06:58:44Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 98,
@@ -48,7 +48,7 @@
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-05T06:53:37Z"
+      "capturedUtc": "2026-12-05T06:58:38Z"
     }
   },
   "projects": [
@@ -99,9 +99,9 @@
   ],
   "gitSync": {
     "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-05T06:57:36Z"
+    "lastCheckedUtc": "2026-12-05T06:58:34Z"
   },
-  "generatedUtc": "2026-12-05T06:57:45.2169916Z",
-  "sourceSha256": "12C28B8530296E61FA65BE3308A3DD9A723CF1C0F6E8F592B0F4C5C85F0C11E5",
+  "generatedUtc": "2026-12-05T06:58:53.6044046Z",
+  "sourceSha256": "9BB9487676E18B8B4F36CEA2FDACC10443B6592C6BE25AF57B4849B28AFB188D",
   "staleAfterMinutes": 30
 }
