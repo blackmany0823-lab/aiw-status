@@ -13,14 +13,14 @@
   "githubSync": "\u6210\u529F",
   "lastSuccessfulSync": "2026-12-05 13:35",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 5,
+    "\u5B8C\u6210": 6,
     "\u5931\u6557": 1,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
     "\u7D50\u679C\u4E0D\u660E": 0
   },
   "agentOrderCounts": {
-    "Claude Code": 804,
+    "Claude Code": 805,
     "Codex": 1073,
     "\u5176\u4ED6": 500
   },
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 93,
       "fiveHourResetsUtc": "2026-12-05T09:41:20Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-05T05:35:51Z"
+      "capturedUtc": "2026-12-05T05:36:55Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 50,
@@ -120,10 +120,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 1,
+    "pendingCommits": 2,
     "lastCheckedUtc": "2026-12-05T05:35:45Z"
   },
-  "generatedUtc": "2026-12-05T05:36:07.1528761Z",
-  "sourceSha256": "7204E43DB6F08D82A7F222FFB87626E309DFE485224CDF4553814C2CFEE6FE89",
+  "generatedUtc": "2026-12-05T05:37:44.2749942Z",
+  "sourceSha256": "BD4D677501B5B96FF54766379A58522F4DD2426B54F3F5AAD52CA34FC64A301C",
   "staleAfterMinutes": 30
 }
