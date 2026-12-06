@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -13,7 +13,7 @@
   "githubSync": "\u6210\u529F",
   "lastSuccessfulSync": "2026-12-07 07:42",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 7,
+    "\u5B8C\u6210": 8,
     "\u5931\u6557": 0,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -30,21 +30,20 @@
       "weeklyRemainingPercent": 73,
       "fiveHourResetsUtc": "2026-12-07T02:02:41Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-06T23:42:53Z"
+      "capturedUtc": "2026-12-06T23:44:00Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 98,
       "weeklyRemainingPercent": 65,
-      "fiveHourResetsUtc": "2026-12-07T04:29:00Z",
-      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
-      "capturedUtc": "2026-12-06T23:38:40Z"
+      "fiveHourResetsUtc": "2026-12-07T04:30:00Z",
+      "capturedUtc": "2026-12-06T23:43:56Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 98,
       "weeklyRemainingPercent": 99,
       "fiveHourResetsUtc": "2026-12-07T00:20:11Z",
       "weeklyResetsUtc": "2026-12-13T02:37:58Z",
-      "capturedUtc": "2026-12-06T23:38:42Z"
+      "capturedUtc": "2026-12-06T23:43:58Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
@@ -58,7 +57,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -99,10 +98,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
+    "pendingCommits": 1,
     "lastCheckedUtc": "2026-12-06T23:42:33Z"
   },
-  "generatedUtc": "2026-12-06T23:42:57.1373889Z",
-  "sourceSha256": "D92484C0F6FDD15C49D5C58734DD760F700A0754573077E7CA012E8823CF3FBD",
+  "generatedUtc": "2026-12-06T23:44:43.4044511Z",
+  "sourceSha256": "B59B0BA72F98C0423E24276E3EB2A7034BEFF6C99CB41740B2D9696A98D64456",
   "staleAfterMinutes": 30
 }
