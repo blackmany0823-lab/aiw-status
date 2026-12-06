@@ -11,7 +11,7 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-06 22:34",
+  "lastSuccessfulSync": "2026-12-06 22:36",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 4,
     "\u5931\u6557": 1,
@@ -21,7 +21,7 @@
   },
   "agentOrderCounts": {
     "Claude Code": 811,
-    "Codex": 1181,
+    "Codex": 1182,
     "\u5176\u4ED6": 537
   },
   "usage": {
@@ -29,15 +29,13 @@
       "fiveHourRemainingPercent": 83,
       "weeklyRemainingPercent": 81,
       "fiveHourResetsUtc": "2026-12-06T16:02:17Z",
-      "weeklyResetsUtc": "2026-12-10T07:39:01Z",
-      "capturedUtc": "2026-12-06T14:35:33Z"
+      "weeklyResetsUtc": "2026-12-10T07:39:00Z",
+      "capturedUtc": "2026-12-06T14:37:39Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 80,
       "weeklyRemainingPercent": 67,
-      "fiveHourResetsUtc": "2026-12-06T16:59:00Z",
-      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
-      "capturedUtc": "2026-12-06T14:34:37Z"
+      "capturedUtc": "2026-12-06T14:37:08Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 97,
@@ -58,7 +56,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 0,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -102,7 +100,7 @@
       "shade": "dark",
       "counts": {
         "queued": 0,
-        "working": 2,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 0
@@ -110,10 +108,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-06T14:34:43Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-06T14:36:39Z"
   },
-  "generatedUtc": "2026-12-06T14:36:15.0970515Z",
-  "sourceSha256": "41A344237FAE55C8E80242649EB058E1E2BE4119D58AE7B23EDAC56E389ED718",
+  "generatedUtc": "2026-12-06T14:37:56.3323905Z",
+  "sourceSha256": "ED148EBF010677C41C19CBA23CBE7DAE995A50E133136A57003E4C0C057E7180",
   "staleAfterMinutes": 30
 }
