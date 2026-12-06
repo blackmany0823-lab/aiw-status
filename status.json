@@ -11,17 +11,17 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-06 15:12",
+  "lastSuccessfulSync": "2026-12-06 15:16",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 4,
-    "\u5931\u6557": 2,
+    "\u5B8C\u6210": 5,
+    "\u5931\u6557": 1,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
     "\u7D50\u679C\u4E0D\u660E": 0
   },
   "agentOrderCounts": {
     "Claude Code": 810,
-    "Codex": 1133,
+    "Codex": 1134,
     "\u5176\u4ED6": 513
   },
   "usage": {
@@ -30,14 +30,12 @@
       "weeklyRemainingPercent": 86,
       "fiveHourResetsUtc": "2026-12-06T11:02:11Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-06T07:14:59Z"
+      "capturedUtc": "2026-12-06T07:17:09Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 95,
       "weeklyRemainingPercent": 75,
-      "fiveHourResetsUtc": "2026-12-06T11:59:00Z",
-      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
-      "capturedUtc": "2026-12-06T07:14:19Z"
+      "capturedUtc": "2026-12-06T07:15:42Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 98,
@@ -49,7 +47,7 @@
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-06T07:11:01Z"
+      "capturedUtc": "2026-12-06T07:16:03Z"
     }
   },
   "projects": [
@@ -99,21 +97,10 @@
     },
     {
       "category": "\u672A\u5206\u985E",
-      "shade": "light",
-      "counts": {
-        "queued": 0,
-        "working": 1,
-        "waitingReview": 0,
-        "reviewing": 0,
-        "waitingOwner": 0
-      }
-    },
-    {
-      "category": "\u672A\u5206\u985E",
       "shade": "dark",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 2,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 0
@@ -121,10 +108,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 1,
-    "lastCheckedUtc": "2026-12-06T07:14:49Z"
+    "pendingCommits": 0,
+    "lastCheckedUtc": "2026-12-06T07:16:40Z"
   },
-  "generatedUtc": "2026-12-06T07:15:04.2957203Z",
-  "sourceSha256": "D17DE45966B4613B457518232231F3A129A68C2A6446F0F99BD64701BE5A59E3",
+  "generatedUtc": "2026-12-06T07:17:27.7708404Z",
+  "sourceSha256": "1B5E349812AE4987B08BA100828F8F1C3A6B4259465F1BA027AC74B619D6ED89",
   "staleAfterMinutes": 30
 }
