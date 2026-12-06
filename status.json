@@ -11,7 +11,7 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-06 08:59",
+  "lastSuccessfulSync": "2026-12-06 09:01",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 3,
     "\u5931\u6557": 3,
@@ -26,24 +26,25 @@
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 97,
+      "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 88,
-      "fiveHourResetsUtc": "2026-12-06T01:01:59Z",
-      "weeklyResetsUtc": "2026-12-10T07:39:01Z",
-      "capturedUtc": "2026-12-06T00:59:26Z"
+      "fiveHourResetsUtc": "2026-12-06T06:02:03Z",
+      "weeklyResetsUtc": "2026-12-10T07:39:00Z",
+      "capturedUtc": "2026-12-06T01:02:29Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 96,
       "weeklyRemainingPercent": 77,
-      "fiveHourResetsUtc": "2026-12-06T05:50:00Z",
-      "capturedUtc": "2026-12-06T00:59:46Z"
+      "fiveHourResetsUtc": "2026-12-06T05:49:00Z",
+      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
+      "capturedUtc": "2026-12-06T01:02:01Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 100,
-      "fiveHourResetsUtc": "2026-12-06T05:55:41Z",
-      "weeklyResetsUtc": "2026-12-13T00:55:41Z",
-      "capturedUtc": "2026-12-06T00:55:41Z"
+      "fiveHourResetsUtc": "2026-12-06T06:02:03Z",
+      "weeklyResetsUtc": "2026-12-13T01:02:03Z",
+      "capturedUtc": "2026-12-06T01:02:03Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
@@ -98,10 +99,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-06T00:59:35Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-06T01:01:59Z"
   },
-  "generatedUtc": "2026-12-06T01:00:24.3936281Z",
-  "sourceSha256": "7EEFDE6CC9AF485490829E37E0A5A565B29DF3C8A951971B708817FDE3A14EA1",
+  "generatedUtc": "2026-12-06T01:02:49.9513249Z",
+  "sourceSha256": "4AD173E77456064E312655E15BC094267C48AE2A805549A9061A551406EFAA11",
   "staleAfterMinutes": 30
 }
