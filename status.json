@@ -11,17 +11,17 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-06 23:09",
+  "lastSuccessfulSync": "2026-12-06 23:11",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 3,
-    "\u5931\u6557": 2,
+    "\u5B8C\u6210": 4,
+    "\u5931\u6557": 1,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
     "\u7D50\u679C\u4E0D\u660E": 0
   },
   "agentOrderCounts": {
     "Claude Code": 811,
-    "Codex": 1192,
+    "Codex": 1193,
     "\u5176\u4ED6": 540
   },
   "usage": {
@@ -30,12 +30,14 @@
       "weeklyRemainingPercent": 80,
       "fiveHourResetsUtc": "2026-12-06T16:02:17Z",
       "weeklyResetsUtc": "2026-12-10T07:39:01Z",
-      "capturedUtc": "2026-12-06T15:10:10Z"
+      "capturedUtc": "2026-12-06T15:12:15Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 77,
       "weeklyRemainingPercent": 67,
-      "capturedUtc": "2026-12-06T15:08:32Z"
+      "fiveHourResetsUtc": "2026-12-06T16:59:00Z",
+      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
+      "capturedUtc": "2026-12-06T15:11:57Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 98,
@@ -56,7 +58,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -105,13 +107,24 @@
         "reviewing": 0,
         "waitingOwner": 0
       }
+    },
+    {
+      "category": "\u672A\u5206\u985E",
+      "shade": "dark",
+      "counts": {
+        "queued": 0,
+        "working": 1,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
     }
   ],
   "gitSync": {
     "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-06T15:10:47Z"
+    "lastCheckedUtc": "2026-12-06T15:11:42Z"
   },
-  "generatedUtc": "2026-12-06T15:10:59.2173692Z",
-  "sourceSha256": "871D58222FE540353F762CC2845223F797A49B686FF0347DAA717793DCB780FC",
+  "generatedUtc": "2026-12-06T15:12:26.7563163Z",
+  "sourceSha256": "548AEB15CDF17E41E4E8B1DB9B155822888DC53CCEA5AB97120FB6645BCDBAC2",
   "staleAfterMinutes": 30
 }
