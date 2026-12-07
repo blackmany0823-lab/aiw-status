@@ -11,7 +11,7 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-07 21:12",
+  "lastSuccessfulSync": "2026-12-07 21:14",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 5,
     "\u5931\u6557": 2,
@@ -29,25 +29,27 @@
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 68,
       "fiveHourResetsUtc": "2026-12-07T17:02:59Z",
-      "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-07T13:14:06Z"
+      "weeklyResetsUtc": "2026-12-10T07:39:01Z",
+      "capturedUtc": "2026-12-07T13:15:08Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 88,
+      "fiveHourRemainingPercent": 87,
       "weeklyRemainingPercent": 58,
-      "capturedUtc": "2026-12-07T13:09:40Z"
+      "fiveHourResetsUtc": "2026-12-07T15:59:00Z",
+      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
+      "capturedUtc": "2026-12-07T13:15:09Z"
     },
     "agy": {
-      "fiveHourRemainingPercent": 100,
-      "weeklyRemainingPercent": 98,
-      "fiveHourResetsUtc": "2026-12-07T18:09:42Z",
+      "fiveHourRemainingPercent": 99,
+      "weeklyRemainingPercent": 97,
+      "fiveHourResetsUtc": "2026-12-07T18:14:52Z",
       "weeklyResetsUtc": "2026-12-13T02:37:58Z",
-      "capturedUtc": "2026-12-07T13:09:43Z"
+      "capturedUtc": "2026-12-07T13:15:12Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-07T13:10:17Z"
+      "capturedUtc": "2026-12-07T13:15:18Z"
     }
   },
   "projects": [
@@ -97,10 +99,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-07T13:12:33Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-07T13:14:42Z"
   },
-  "generatedUtc": "2026-12-07T13:14:09.5471209Z",
-  "sourceSha256": "A28CA345BE78B64909B553D2AC744822BE6FD60C5EAB53CA70F3FF0D7398F1B1",
+  "generatedUtc": "2026-12-07T13:15:40.8333512Z",
+  "sourceSha256": "1ABD34B2B5D55844992D7D647B5BEA432BAF504008D5E469D1F450F5EC739A28",
   "staleAfterMinutes": 30
 }
