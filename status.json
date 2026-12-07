@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -14,7 +14,7 @@
   "lastSuccessfulSync": "2026-12-07 12:57",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 4,
-    "\u5931\u6557": 3,
+    "\u5931\u6557": 4,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
     "\u7D50\u679C\u4E0D\u660E": 0
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 69,
       "fiveHourResetsUtc": "2026-12-07T07:02:46Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-07T04:57:57Z"
+      "capturedUtc": "2026-12-07T04:58:57Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 97,
@@ -58,7 +58,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -99,10 +99,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
+    "pendingCommits": 1,
     "lastCheckedUtc": "2026-12-07T04:57:38Z"
   },
-  "generatedUtc": "2026-12-07T04:58:05.4237900Z",
-  "sourceSha256": "E53712BDBE83E339313568A212B03402E3A651519CBBCEB6B711A1986BF4D0E4",
+  "generatedUtc": "2026-12-07T04:59:42.9654553Z",
+  "sourceSha256": "716BB4BE453E20F6653A58C01C212B382BE4AC17664714480BCCDA6B00EE9B69",
   "staleAfterMinutes": 30
 }
