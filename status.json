@@ -30,12 +30,14 @@
       "weeklyRemainingPercent": 67,
       "fiveHourResetsUtc": "2026-12-07T22:03:04Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-07T19:49:12Z"
+      "capturedUtc": "2026-12-07T19:51:22Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 95,
       "weeklyRemainingPercent": 54,
-      "capturedUtc": "2026-12-07T19:45:14Z"
+      "fiveHourResetsUtc": "2026-12-07T20:59:00Z",
+      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
+      "capturedUtc": "2026-12-07T19:51:03Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
@@ -100,7 +102,7 @@
     "pendingCommits": 0,
     "lastCheckedUtc": "2026-12-07T19:49:43Z"
   },
-  "generatedUtc": "2026-12-07T19:50:19.4889561Z",
-  "sourceSha256": "9913BE1EC2B3E25711AAA171C1D3DCFE1B045715DAA028B2EA865FA05FF1E1B0",
+  "generatedUtc": "2026-12-07T19:51:31.2721455Z",
+  "sourceSha256": "B59F201B24C1050298806B615B726B39BF8DE21CA859A4A7FB06F27D66AC8F7E",
   "staleAfterMinutes": 30
 }
