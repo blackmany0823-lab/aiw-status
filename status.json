@@ -11,7 +11,7 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-07 18:01",
+  "lastSuccessfulSync": "2026-12-07 18:03",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 5,
     "\u5931\u6557": 3,
@@ -29,14 +29,13 @@
       "fiveHourRemainingPercent": 98,
       "weeklyRemainingPercent": 69,
       "fiveHourResetsUtc": "2026-12-07T12:02:53Z",
-      "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-07T10:02:06Z"
+      "weeklyResetsUtc": "2026-12-10T07:39:01Z",
+      "capturedUtc": "2026-12-07T10:03:11Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 60,
-      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
-      "capturedUtc": "2026-12-07T10:01:15Z"
+      "capturedUtc": "2026-12-07T10:03:39Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
@@ -98,10 +97,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 1,
-    "lastCheckedUtc": "2026-12-07T10:01:33Z"
+    "pendingCommits": 0,
+    "lastCheckedUtc": "2026-12-07T10:03:38Z"
   },
-  "generatedUtc": "2026-12-07T10:03:05.5415892Z",
-  "sourceSha256": "7BF79BA4F9C940EE5F7D4BA79FAA43181EE2AF3E2E300651094E2E78545852C1",
+  "generatedUtc": "2026-12-07T10:04:10.0554824Z",
+  "sourceSha256": "8C4D6460611D5F6B7F0F1774C47F62446853E801D6A9F189065FC10E7CBC0088",
   "staleAfterMinutes": 30
 }
