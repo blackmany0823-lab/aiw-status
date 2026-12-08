@@ -11,7 +11,7 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-09 02:34",
+  "lastSuccessfulSync": "2026-12-09 02:35",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 6,
     "\u5931\u6557": 0,
@@ -21,7 +21,7 @@
   },
   "agentOrderCounts": {
     "Claude Code": 816,
-    "Codex": 1346,
+    "Codex": 1347,
     "\u5176\u4ED6": 566
   },
   "usage": {
@@ -30,20 +30,20 @@
       "weeklyRemainingPercent": 62,
       "fiveHourResetsUtc": "2026-12-08T23:23:51Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-08T18:34:38Z"
+      "capturedUtc": "2026-12-08T18:35:41Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 98,
+      "fiveHourRemainingPercent": 97,
       "weeklyRemainingPercent": 44,
       "fiveHourResetsUtc": "2026-12-08T21:40:00Z",
-      "capturedUtc": "2026-12-08T18:31:54Z"
+      "capturedUtc": "2026-12-08T18:35:30Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 96,
-      "weeklyRemainingPercent": 96,
+      "weeklyRemainingPercent": 95,
       "fiveHourResetsUtc": "2026-12-08T18:59:00Z",
       "weeklyResetsUtc": "2026-12-13T02:37:58Z",
-      "capturedUtc": "2026-12-08T18:29:27Z"
+      "capturedUtc": "2026-12-08T18:35:43Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
@@ -57,7 +57,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 0,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -98,10 +98,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-08T18:34:42Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-08T18:35:35Z"
   },
-  "generatedUtc": "2026-12-08T18:35:02.8170531Z",
-  "sourceSha256": "62432938CCAD25EF872B810961A0F4DD059ED7961F84494FB49C34F713702E86",
+  "generatedUtc": "2026-12-08T18:36:28.0215863Z",
+  "sourceSha256": "A719C960740CE0D88C348B702F572CCD738FB6D0F83AF6911553564BAC3BB831",
   "staleAfterMinutes": 30
 }
