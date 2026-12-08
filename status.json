@@ -11,7 +11,7 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-09 00:39",
+  "lastSuccessfulSync": "2026-12-09 00:42",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 4,
     "\u5931\u6557": 1,
@@ -28,27 +28,26 @@
     "openai": {
       "fiveHourRemainingPercent": 86,
       "weeklyRemainingPercent": 63,
-      "fiveHourResetsUtc": "2026-12-08T18:04:17Z",
-      "weeklyResetsUtc": "2026-12-10T07:39:01Z",
-      "capturedUtc": "2026-12-08T16:40:36Z"
+      "fiveHourResetsUtc": "2026-12-08T18:04:16Z",
+      "weeklyResetsUtc": "2026-12-10T07:39:00Z",
+      "capturedUtc": "2026-12-08T16:42:40Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 69,
+      "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 45,
-      "fiveHourResetsUtc": "2026-12-08T16:40:00Z",
-      "capturedUtc": "2026-12-08T16:36:24Z"
+      "capturedUtc": "2026-12-08T16:41:02Z"
     },
     "agy": {
-      "fiveHourRemainingPercent": 96,
-      "weeklyRemainingPercent": 95,
+      "fiveHourRemainingPercent": 95,
+      "weeklyRemainingPercent": 94,
       "fiveHourResetsUtc": "2026-12-08T18:59:00Z",
       "weeklyResetsUtc": "2026-12-13T02:37:58Z",
-      "capturedUtc": "2026-12-08T16:36:13Z"
+      "capturedUtc": "2026-12-08T16:42:17Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-08T16:36:25Z"
+      "capturedUtc": "2026-12-08T16:41:27Z"
     }
   },
   "projects": [
@@ -98,10 +97,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-08T16:39:47Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-08T16:42:36Z"
   },
-  "generatedUtc": "2026-12-08T16:41:01.3316992Z",
-  "sourceSha256": "A3E32FB5F084D0177A5CAE4604CE21B090A2D3A4F513575DD3A99B99F841BD50",
+  "generatedUtc": "2026-12-08T16:43:01.4355192Z",
+  "sourceSha256": "65EF7427D03328B55603B74971A3BB1A28BF036B093A0D204BA9C4F7389F2E66",
   "staleAfterMinutes": 30
 }
