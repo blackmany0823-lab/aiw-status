@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -13,7 +13,7 @@
   "githubSync": "\u6210\u529F",
   "lastSuccessfulSync": "2026-12-08 15:05",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 7,
+    "\u5B8C\u6210": 8,
     "\u5931\u6557": 0,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -30,14 +30,14 @@
       "weeklyRemainingPercent": 65,
       "fiveHourResetsUtc": "2026-12-08T08:03:23Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-08T07:05:34Z"
+      "capturedUtc": "2026-12-08T07:07:39Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 88,
+      "fiveHourRemainingPercent": 87,
       "weeklyRemainingPercent": 49,
       "fiveHourResetsUtc": "2026-12-08T10:29:00Z",
       "weeklyResetsUtc": "2026-12-11T04:59:00Z",
-      "capturedUtc": "2026-12-08T07:02:53Z"
+      "capturedUtc": "2026-12-08T07:07:30Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 99,
@@ -49,7 +49,7 @@
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-08T07:01:15Z"
+      "capturedUtc": "2026-12-08T07:06:18Z"
     }
   },
   "projects": [
@@ -58,7 +58,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -100,9 +100,9 @@
   ],
   "gitSync": {
     "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-08T07:05:50Z"
+    "lastCheckedUtc": "2026-12-08T07:07:48Z"
   },
-  "generatedUtc": "2026-12-08T07:06:15.2487129Z",
-  "sourceSha256": "9ED2CFFD33B36F1812C1BD6C7A8C48AE183D2CA37D866E800E888513D983F19D",
+  "generatedUtc": "2026-12-08T07:08:02.4030485Z",
+  "sourceSha256": "B2D75C37175125B3669C5C59399B10A480BD1757F4AB0705EE59E326E403003A",
   "staleAfterMinutes": 30
 }
