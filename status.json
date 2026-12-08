@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
+    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -11,16 +11,16 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-08 08:50",
+  "lastSuccessfulSync": "2026-12-08 08:52",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 7,
+    "\u5B8C\u6210": 6,
     "\u5931\u6557": 1,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
     "\u7D50\u679C\u4E0D\u660E": 0
   },
   "agentOrderCounts": {
-    "Claude Code": 812,
+    "Claude Code": 813,
     "Codex": 1311,
     "\u5176\u4ED6": 551
   },
@@ -30,13 +30,14 @@
       "weeklyRemainingPercent": 67,
       "fiveHourResetsUtc": "2026-12-08T03:03:13Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-08T00:50:57Z"
+      "capturedUtc": "2026-12-08T00:53:03Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 91,
+      "fiveHourRemainingPercent": 85,
       "weeklyRemainingPercent": 53,
-      "fiveHourResetsUtc": "2026-12-08T05:30:00Z",
-      "capturedUtc": "2026-12-08T00:48:14Z"
+      "fiveHourResetsUtc": "2026-12-08T05:29:00Z",
+      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
+      "capturedUtc": "2026-12-08T00:53:29Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
@@ -57,7 +58,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 0,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -98,10 +99,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-08T00:50:43Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-08T00:52:37Z"
   },
-  "generatedUtc": "2026-12-08T00:51:15.9927060Z",
-  "sourceSha256": "B1F67632BE8F896661D2E0237A94A47A4783DD8287AB2AF298F147D2F25A4C4F",
+  "generatedUtc": "2026-12-08T00:53:38.2643485Z",
+  "sourceSha256": "986A14004894F911996AA1FD7AA84BAF4B9155282185622E42ADC7A3873E9F63",
   "staleAfterMinutes": 30
 }
