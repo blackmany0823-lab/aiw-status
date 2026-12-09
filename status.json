@@ -11,7 +11,7 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-09 13:22",
+  "lastSuccessfulSync": "2026-12-09 13:24",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 7,
     "\u5931\u6557": 1,
@@ -26,30 +26,29 @@
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 99,
+      "fiveHourRemainingPercent": 98,
       "weeklyRemainingPercent": 60,
-      "fiveHourResetsUtc": "2026-12-09T09:23:59Z",
-      "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-09T05:23:16Z"
+      "fiveHourResetsUtc": "2026-12-09T09:24:00Z",
+      "weeklyResetsUtc": "2026-12-10T07:39:01Z",
+      "capturedUtc": "2026-12-09T05:24:20Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 97,
       "weeklyRemainingPercent": 42,
-      "fiveHourResetsUtc": "2026-12-09T08:39:00Z",
-      "weeklyResetsUtc": "2026-12-11T04:59:00Z",
-      "capturedUtc": "2026-12-09T05:23:25Z"
+      "fiveHourResetsUtc": "2026-12-09T08:40:00Z",
+      "capturedUtc": "2026-12-09T05:24:52Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 96,
       "fiveHourResetsUtc": "2026-12-09T07:22:34Z",
       "weeklyResetsUtc": "2026-12-13T02:37:58Z",
-      "capturedUtc": "2026-12-09T05:18:43Z"
+      "capturedUtc": "2026-12-09T05:24:05Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-09T05:20:05Z"
+      "capturedUtc": "2026-12-09T05:25:06Z"
     }
   },
   "projects": [
@@ -100,9 +99,9 @@
   ],
   "gitSync": {
     "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-09T05:22:38Z"
+    "lastCheckedUtc": "2026-12-09T05:24:44Z"
   },
-  "generatedUtc": "2026-12-09T05:24:04.5094639Z",
-  "sourceSha256": "121C1D858811F586D21AE5EE66C79CE5F2499CBD40203691B22DAC2FB5B967C2",
+  "generatedUtc": "2026-12-09T05:25:10.9570208Z",
+  "sourceSha256": "448862273DB81C171A536933566832C0CAD69579E89DD74C0798150ABE523DFE",
   "staleAfterMinutes": 30
 }
