@@ -11,7 +11,7 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-11 00:08",
+  "lastSuccessfulSync": "2026-12-11 00:10",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 4,
     "\u5931\u6557": 3,
@@ -21,22 +21,22 @@
   },
   "agentOrderCounts": {
     "Claude Code": 826,
-    "Codex": 1428,
+    "Codex": 1429,
     "\u5176\u4ED6": 585
   },
   "usage": {
     "openai": {
       "fiveHourRemainingPercent": 98,
       "weeklyRemainingPercent": 86,
-      "fiveHourResetsUtc": "2026-12-10T20:25:07Z",
+      "fiveHourResetsUtc": "2026-12-10T20:25:06Z",
       "weeklyResetsUtc": "2026-12-17T07:44:52Z",
-      "capturedUtc": "2026-12-10T16:10:12Z"
+      "capturedUtc": "2026-12-10T16:11:13Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 68,
       "weeklyRemainingPercent": 20,
       "fiveHourResetsUtc": "2026-12-10T17:50:00Z",
-      "capturedUtc": "2026-12-10T16:07:37Z"
+      "capturedUtc": "2026-12-10T16:10:38Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 97,
@@ -48,7 +48,7 @@
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-10T16:05:39Z"
+      "capturedUtc": "2026-12-10T16:10:39Z"
     }
   },
   "projects": [
@@ -57,7 +57,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 0,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -98,10 +98,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 1,
-    "lastCheckedUtc": "2026-12-10T16:08:44Z"
+    "pendingCommits": 0,
+    "lastCheckedUtc": "2026-12-10T16:10:38Z"
   },
-  "generatedUtc": "2026-12-10T16:10:31.4306326Z",
-  "sourceSha256": "57CB9F4A9B15805A22CF9DD1B67F903DA45C885930ADB7BEBC58DDB4C4F7B6A4",
+  "generatedUtc": "2026-12-10T16:11:56.0972538Z",
+  "sourceSha256": "88BC19628C8D49A045D7FD6DAEFEF261F6F6DC21BC2787B3EEAA8AC9623B3B00",
   "staleAfterMinutes": 30
 }
