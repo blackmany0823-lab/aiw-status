@@ -26,16 +26,16 @@
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 96,
+      "fiveHourRemainingPercent": 95,
       "weeklyRemainingPercent": 52,
       "fiveHourResetsUtc": "2026-12-10T10:24:37Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-10T06:21:00Z"
+      "capturedUtc": "2026-12-10T06:22:06Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 29,
-      "capturedUtc": "2026-12-10T06:17:22Z"
+      "capturedUtc": "2026-12-10T06:22:48Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 99,
@@ -47,7 +47,7 @@
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-10T06:17:40Z"
+      "capturedUtc": "2026-12-10T06:22:44Z"
     }
   },
   "projects": [
@@ -97,10 +97,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
+    "pendingCommits": 1,
     "lastCheckedUtc": "2026-12-10T06:21:31Z"
   },
-  "generatedUtc": "2026-12-10T06:21:55.8869555Z",
-  "sourceSha256": "2FD386FD9A3FF67635385BD54BC4831617F6426FBA391B19327F0EF765E789DC",
+  "generatedUtc": "2026-12-10T06:23:00.5819663Z",
+  "sourceSha256": "4F5845892FC1A856E1A6FE7F305032A4A7CD753D99701701EDEBE9ACA0A686C6",
   "staleAfterMinutes": 30
 }
