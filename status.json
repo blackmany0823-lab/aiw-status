@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -11,13 +11,13 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-10 21:51",
+  "lastSuccessfulSync": "2026-12-10 21:53",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 5,
     "\u5931\u6557": 2,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
-    "\u7D50\u679C\u4E0D\u660E": 0
+    "\u7D50\u679C\u4E0D\u660E": 1
   },
   "agentOrderCounts": {
     "Claude Code": 826,
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 96,
       "fiveHourResetsUtc": "2026-12-10T15:24:52Z",
       "weeklyResetsUtc": "2026-12-17T07:44:52Z",
-      "capturedUtc": "2026-12-10T13:52:49Z"
+      "capturedUtc": "2026-12-10T13:53:55Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 84,
@@ -39,11 +39,11 @@
       "capturedUtc": "2026-12-10T13:50:15Z"
     },
     "agy": {
-      "fiveHourRemainingPercent": 96,
-      "weeklyRemainingPercent": 91,
+      "fiveHourRemainingPercent": 97,
+      "weeklyRemainingPercent": 93,
       "fiveHourResetsUtc": "2026-12-10T17:13:16Z",
       "weeklyResetsUtc": "2026-12-13T02:37:58Z",
-      "capturedUtc": "2026-12-10T13:47:36Z"
+      "capturedUtc": "2026-12-10T13:52:56Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
@@ -99,9 +99,9 @@
   ],
   "gitSync": {
     "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-10T13:51:33Z"
+    "lastCheckedUtc": "2026-12-10T13:53:31Z"
   },
-  "generatedUtc": "2026-12-10T13:52:54.0292178Z",
-  "sourceSha256": "5206BA8DE4B4A04B588A13AC3B98D4D51F9F947A9DA7F70F06318F8F7575C7AE",
+  "generatedUtc": "2026-12-10T13:53:59.2693348Z",
+  "sourceSha256": "7981766709A96776536E5CDE964B9221E15D68EE433B539D2C5A71107645E091",
   "staleAfterMinutes": 30
 }
