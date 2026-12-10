@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
+    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -11,9 +11,9 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-10 15:40",
+  "lastSuccessfulSync": "2026-12-10 15:41",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 6,
+    "\u5B8C\u6210": 5,
     "\u5931\u6557": 2,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -22,15 +22,15 @@
   "agentOrderCounts": {
     "Claude Code": 825,
     "Codex": 1409,
-    "\u5176\u4ED6": 578
+    "\u5176\u4ED6": 579
   },
   "usage": {
     "openai": {
       "fiveHourRemainingPercent": 92,
       "weeklyRemainingPercent": 100,
       "fiveHourResetsUtc": "2026-12-10T10:24:37Z",
-      "weeklyResetsUtc": "2026-12-17T07:40:11Z",
-      "capturedUtc": "2026-12-10T07:40:15Z"
+      "weeklyResetsUtc": "2026-12-17T07:41:15Z",
+      "capturedUtc": "2026-12-10T07:41:19Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 96,
@@ -43,7 +43,7 @@
       "weeklyRemainingPercent": 93,
       "fiveHourResetsUtc": "2026-12-10T08:50:12Z",
       "weeklyResetsUtc": "2026-12-13T02:37:58Z",
-      "capturedUtc": "2026-12-10T07:35:57Z"
+      "capturedUtc": "2026-12-10T07:41:14Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
@@ -98,10 +98,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-10T07:40:29Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-10T07:41:29Z"
   },
-  "generatedUtc": "2026-12-10T07:40:54.7921750Z",
-  "sourceSha256": "D41FDB4B2ED98177FC97E61434F81A42BE3E14C04DEE6597A3BF0829A547C780",
+  "generatedUtc": "2026-12-10T07:42:17.0246346Z",
+  "sourceSha256": "6D9852E5954C3599A59FEB72BEA817532FC4F3362163DF3B98F77238A8075833",
   "staleAfterMinutes": 30
 }
