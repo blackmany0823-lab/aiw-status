@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -13,7 +13,7 @@
   "githubSync": "\u6210\u529F",
   "lastSuccessfulSync": "2026-12-10 08:03",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 7,
+    "\u5B8C\u6210": 8,
     "\u5931\u6557": 0,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -30,19 +30,19 @@
       "weeklyRemainingPercent": 55,
       "fiveHourResetsUtc": "2026-12-10T00:24:30Z",
       "weeklyResetsUtc": "2026-12-10T07:39:00Z",
-      "capturedUtc": "2026-12-10T00:03:28Z"
+      "capturedUtc": "2026-12-10T00:05:35Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 88,
       "weeklyRemainingPercent": 33,
-      "capturedUtc": "2026-12-09T23:59:47Z"
+      "capturedUtc": "2026-12-10T00:04:59Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 95,
       "fiveHourResetsUtc": "2026-12-10T02:29:56Z",
       "weeklyResetsUtc": "2026-12-13T02:37:58Z",
-      "capturedUtc": "2026-12-09T23:58:48Z"
+      "capturedUtc": "2026-12-10T00:04:59Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
@@ -56,7 +56,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -97,10 +97,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
+    "pendingCommits": 1,
     "lastCheckedUtc": "2026-12-10T00:03:40Z"
   },
-  "generatedUtc": "2026-12-10T00:04:11.3006621Z",
-  "sourceSha256": "44970C48BC5E3C533D7E72BA4723635DE764A270CCAEB93065B67A326C3FD441",
+  "generatedUtc": "2026-12-10T00:05:48.7204663Z",
+  "sourceSha256": "27067B6CFCA220858D0276275DA22D495395172D6D32B943A09A3F1EA32F9AEA",
   "staleAfterMinutes": 30
 }
