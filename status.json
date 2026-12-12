@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 4 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -11,9 +11,9 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-13 00:00",
+  "lastSuccessfulSync": "2026-12-13 00:02",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 4,
+    "\u5B8C\u6210": 7,
     "\u5931\u6557": 0,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -29,8 +29,8 @@
       "fiveHourRemainingPercent": 95,
       "weeklyRemainingPercent": 95,
       "fiveHourResetsUtc": "2026-12-12T19:06:35Z",
-      "weeklyResetsUtc": "2026-12-19T04:06:09Z",
-      "capturedUtc": "2026-12-12T16:01:53Z"
+      "weeklyResetsUtc": "2026-12-19T04:06:08Z",
+      "capturedUtc": "2026-12-12T16:02:55Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
@@ -51,7 +51,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -89,24 +89,13 @@
         "reviewing": 0,
         "waitingOwner": 20
       }
-    },
-    {
-      "category": "\u672A\u5206\u985E",
-      "shade": "light",
-      "counts": {
-        "queued": 0,
-        "working": 1,
-        "waitingReview": 0,
-        "reviewing": 0,
-        "waitingOwner": 0
-      }
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-12T16:00:42Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-12T16:03:45Z"
   },
-  "generatedUtc": "2026-12-12T16:02:43.8202130Z",
-  "sourceSha256": "D47DB4135BA312A4D3EFE854CFE0D3919996B3C9B312B7458D4938DFA267532A",
+  "generatedUtc": "2026-12-12T16:03:54.5130434Z",
+  "sourceSha256": "B1AC09C1A4A8891590FB34D3FC22F4B8AF6321A4B7B27168544A435E51FCAE25",
   "staleAfterMinutes": 30
 }
