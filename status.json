@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
+    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -13,7 +13,7 @@
   "githubSync": "\u6210\u529F",
   "lastSuccessfulSync": "2026-12-12 23:56",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 7,
+    "\u5B8C\u6210": 6,
     "\u5931\u6557": 0,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -22,15 +22,15 @@
   "agentOrderCounts": {
     "Claude Code": 841,
     "Codex": 1483,
-    "\u5176\u4ED6": 620
+    "\u5176\u4ED6": 621
   },
   "usage": {
     "openai": {
       "fiveHourRemainingPercent": 96,
       "weeklyRemainingPercent": 95,
       "fiveHourResetsUtc": "2026-12-12T19:06:35Z",
-      "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-12T15:56:29Z"
+      "weeklyResetsUtc": "2026-12-19T04:06:09Z",
+      "capturedUtc": "2026-12-12T15:57:35Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
@@ -92,10 +92,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
+    "pendingCommits": 1,
     "lastCheckedUtc": "2026-12-12T15:56:41Z"
   },
-  "generatedUtc": "2026-12-12T15:57:37.3904219Z",
-  "sourceSha256": "7CAF87442C5453D3FE17F450C9AE785495B7ADE07FF73BCD4B6771D1A26F9EE2",
+  "generatedUtc": "2026-12-12T15:58:43.1359637Z",
+  "sourceSha256": "39264F2624DE55F4A58DB80CC628B3F61FE7E1F55D7831162A2C9805C7BBC79F",
   "staleAfterMinutes": 30
 }
