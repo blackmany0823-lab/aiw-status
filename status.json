@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 4 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6709 2 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -11,9 +11,9 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-13 02:43",
+  "lastSuccessfulSync": "2026-12-13 02:44",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 4,
+    "\u5B8C\u6210": 6,
     "\u5931\u6557": 0,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 94,
       "fiveHourResetsUtc": "2026-12-12T19:06:35Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-12T18:43:25Z"
+      "capturedUtc": "2026-12-12T18:44:27Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 97,
@@ -51,7 +51,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -92,17 +92,6 @@
     },
     {
       "category": "\u672A\u5206\u985E",
-      "shade": "dark",
-      "counts": {
-        "queued": 0,
-        "working": 1,
-        "waitingReview": 0,
-        "reviewing": 0,
-        "waitingOwner": 0
-      }
-    },
-    {
-      "category": "\u672A\u5206\u985E",
       "shade": "light",
       "counts": {
         "queued": 0,
@@ -115,9 +104,9 @@
   ],
   "gitSync": {
     "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-12T18:43:42Z"
+    "lastCheckedUtc": "2026-12-12T18:44:42Z"
   },
-  "generatedUtc": "2026-12-12T18:44:26.4086021Z",
-  "sourceSha256": "5B5CD27E8FBAB6D793063CDBF8A541FE07AD5D5817D79F7CFF8113D53BE1462D",
+  "generatedUtc": "2026-12-12T18:45:26.6637965Z",
+  "sourceSha256": "0ACB4763E48741C2A84B07D230378FFEB7C0B7D09A5A19EB6BEDA9CFE4B7DBF5",
   "staleAfterMinutes": 30
 }
