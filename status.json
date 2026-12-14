@@ -26,11 +26,11 @@
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 100,
+      "fiveHourRemainingPercent": 99,
       "weeklyRemainingPercent": 85,
       "fiveHourResetsUtc": "2026-12-15T02:08:25Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-14T22:07:24Z"
+      "capturedUtc": "2026-12-14T22:09:31Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 100,
@@ -98,9 +98,9 @@
   ],
   "gitSync": {
     "pendingCommits": 3,
-    "lastCheckedUtc": "2026-12-14T22:05:28Z"
+    "lastCheckedUtc": "2026-12-14T22:09:28Z"
   },
-  "generatedUtc": "2026-12-14T22:08:32.1120632Z",
-  "sourceSha256": "A30D9B36A536FDAFE49C3E7E58689942C3D7E33FD2F75411387919FB46BDE65E",
+  "generatedUtc": "2026-12-14T22:09:48.7476960Z",
+  "sourceSha256": "662C4259985C5268C380E1BDF15360691D575E6A64DE1E494B0A3997E2BF5597",
   "staleAfterMinutes": 30
 }
