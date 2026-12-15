@@ -22,15 +22,15 @@
   "agentOrderCounts": {
     "Claude Code": 857,
     "Codex": 1558,
-    "\u5176\u4ED6": 673
+    "\u5176\u4ED6": 674
   },
   "usage": {
     "openai": {
       "fiveHourRemainingPercent": 98,
       "weeklyRemainingPercent": 81,
       "fiveHourResetsUtc": "2026-12-15T12:08:57Z",
-      "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-15T08:05:08Z"
+      "weeklyResetsUtc": "2026-12-19T04:06:09Z",
+      "capturedUtc": "2026-12-15T08:07:15Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 95,
@@ -101,7 +101,7 @@
     "pendingCommits": 108,
     "lastCheckedUtc": "2026-12-15T08:02:28Z"
   },
-  "generatedUtc": "2026-12-15T08:05:36.0453188Z",
-  "sourceSha256": "CC070C2A10FDA0B7787238255F7F4C09A11F7B753AEEC07238F67F76C65649A8",
+  "generatedUtc": "2026-12-15T08:07:44.9554725Z",
+  "sourceSha256": "3117FAAC8921DCA159929652279EB8426BBDE41EA18FFEDFCDEAAD532ABEA79C",
   "staleAfterMinutes": 30
 }
