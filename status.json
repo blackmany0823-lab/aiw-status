@@ -24,7 +24,20 @@
     "Codex": 1547,
     "\u5176\u4ED6": 662
   },
-  "usage": {},
+  "usage": {
+    "openai": {
+      "fiveHourRemainingPercent": 99,
+      "weeklyRemainingPercent": 85,
+      "fiveHourResetsUtc": "2026-12-15T02:08:26Z",
+      "weeklyResetsUtc": "2026-12-19T04:06:09Z",
+      "capturedUtc": "2026-12-15T00:02:11Z"
+    },
+    "claude": {
+      "fiveHourRemainingPercent": 98,
+      "weeklyRemainingPercent": 62,
+      "capturedUtc": "2026-12-15T00:02:34Z"
+    }
+  },
   "projects": [
     {
       "category": "\u672A\u5206\u985E",
@@ -72,10 +85,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 23,
-    "lastCheckedUtc": "2026-12-14T23:52:28Z"
+    "pendingCommits": 24,
+    "lastCheckedUtc": "2026-12-15T00:01:28Z"
   },
-  "generatedUtc": "2026-12-14T23:57:22.4577737Z",
-  "sourceSha256": "6C2DF9B68C9914D3E5DA9BB3EA053F6D23ADD47CA45D3D6B3709C7BE5D605412",
+  "generatedUtc": "2026-12-15T00:02:48.6516864Z",
+  "sourceSha256": "C3C84114EC76E8E61F87C11E0AAFBA0722ECC436455035E62CC145B2F89EE24D",
   "staleAfterMinutes": 30
 }
