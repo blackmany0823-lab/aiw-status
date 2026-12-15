@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -17,7 +17,7 @@
     "\u5931\u6557": 1,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
-    "\u7D50\u679C\u4E0D\u660E": 0
+    "\u7D50\u679C\u4E0D\u660E": 1
   },
   "agentOrderCounts": {
     "Claude Code": 857,
@@ -30,24 +30,24 @@
       "weeklyRemainingPercent": 82,
       "fiveHourResetsUtc": "2026-12-15T07:08:37Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-15T03:20:05Z"
+      "capturedUtc": "2026-12-15T03:22:08Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 84,
       "weeklyRemainingPercent": 60,
-      "capturedUtc": "2026-12-15T03:15:01Z"
+      "capturedUtc": "2026-12-15T03:20:28Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 96,
-      "weeklyRemainingPercent": 95,
+      "weeklyRemainingPercent": 96,
       "fiveHourResetsUtc": "2026-12-15T06:03:25Z",
       "weeklyResetsUtc": "2026-12-20T02:37:58Z",
-      "capturedUtc": "2026-12-15T03:15:46Z"
+      "capturedUtc": "2026-12-15T03:21:45Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-15T03:16:12Z"
+      "capturedUtc": "2026-12-15T03:21:15Z"
     }
   },
   "projects": [
@@ -100,7 +100,7 @@
     "pendingCommits": 58,
     "lastCheckedUtc": "2026-12-15T03:18:27Z"
   },
-  "generatedUtc": "2026-12-15T03:20:27.3729150Z",
-  "sourceSha256": "E55D00C5B846A06CACDFCA598414E169273B557C4FD39D90A41B713E599CE221",
+  "generatedUtc": "2026-12-15T03:22:28.3745961Z",
+  "sourceSha256": "6D3D8B3352ED76BA733A075A6BFAC63640A4853468BC03163C4E60CE61636A88",
   "staleAfterMinutes": 30
 }
