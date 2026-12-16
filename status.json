@@ -21,7 +21,7 @@
   },
   "agentOrderCounts": {
     "Claude Code": 857,
-    "Codex": 1607,
+    "Codex": 1608,
     "\u5176\u4ED6": 678
   },
   "usage": {
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 74,
       "fiveHourResetsUtc": "2026-12-16T18:25:24Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-16T13:33:14Z"
+      "capturedUtc": "2026-12-16T13:34:17Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 84,
@@ -97,7 +97,7 @@
     },
     {
       "category": "\u672A\u5206\u985E",
-      "shade": "light",
+      "shade": "dark",
       "counts": {
         "queued": 0,
         "working": 1,
@@ -108,7 +108,7 @@
     },
     {
       "category": "\u672A\u5206\u985E",
-      "shade": "dark",
+      "shade": "light",
       "counts": {
         "queued": 0,
         "working": 1,
@@ -122,7 +122,7 @@
     "pendingCommits": 430,
     "lastCheckedUtc": "2026-12-16T13:31:28Z"
   },
-  "generatedUtc": "2026-12-16T13:33:30.1375282Z",
-  "sourceSha256": "7A81D134E1292CA93531E8BBB60C307567BCF412EF2114CB20C0A7638C0CADBA",
+  "generatedUtc": "2026-12-16T13:34:40.8749902Z",
+  "sourceSha256": "98E917025C08B4C86795044D247C6013D665FF1B2DEB5736BCE9D2314D9BF731",
   "staleAfterMinutes": 30
 }
