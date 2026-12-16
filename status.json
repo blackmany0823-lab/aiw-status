@@ -26,11 +26,11 @@
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 100,
+      "fiveHourRemainingPercent": 99,
       "weeklyRemainingPercent": 71,
       "fiveHourResetsUtc": "2026-12-16T23:25:32Z",
-      "weeklyResetsUtc": "2026-12-19T04:06:09Z",
-      "capturedUtc": "2026-12-16T20:04:27Z"
+      "weeklyResetsUtc": "2026-12-19T04:06:08Z",
+      "capturedUtc": "2026-12-16T20:06:34Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 89,
@@ -42,7 +42,7 @@
       "weeklyRemainingPercent": 94,
       "fiveHourResetsUtc": "2026-12-16T21:10:12Z",
       "weeklyResetsUtc": "2026-12-20T02:37:58Z",
-      "capturedUtc": "2026-12-16T20:01:04Z"
+      "capturedUtc": "2026-12-16T20:06:22Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
@@ -100,7 +100,7 @@
     "pendingCommits": 500,
     "lastCheckedUtc": "2026-12-16T20:03:29Z"
   },
-  "generatedUtc": "2026-12-16T20:05:20.9080201Z",
-  "sourceSha256": "350DA27B2EB431FAD50EA5BB6BB5CBCC37604D7975613DDBBAD45DB5F318CB3C",
+  "generatedUtc": "2026-12-16T20:06:46.5851770Z",
+  "sourceSha256": "48AA7644F86D5A5801C94DBCCC5FBC4C76C15363CAAB3E12BB2C500DED628DCF",
   "staleAfterMinutes": 30
 }
