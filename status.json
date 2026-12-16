@@ -21,7 +21,7 @@
   },
   "agentOrderCounts": {
     "Claude Code": 857,
-    "Codex": 1620,
+    "Codex": 1621,
     "\u5176\u4ED6": 678
   },
   "usage": {
@@ -30,12 +30,12 @@
       "weeklyRemainingPercent": 73,
       "fiveHourResetsUtc": "2026-12-16T18:25:24Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-16T14:47:44Z"
+      "capturedUtc": "2026-12-16T14:48:45Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 76,
       "weeklyRemainingPercent": 44,
-      "capturedUtc": "2026-12-16T14:42:25Z"
+      "capturedUtc": "2026-12-16T14:48:47Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
@@ -97,7 +97,7 @@
     },
     {
       "category": "\u672A\u5206\u985E",
-      "shade": "light",
+      "shade": "dark",
       "counts": {
         "queued": 0,
         "working": 1,
@@ -108,7 +108,7 @@
     },
     {
       "category": "\u672A\u5206\u985E",
-      "shade": "dark",
+      "shade": "light",
       "counts": {
         "queued": 0,
         "working": 1,
@@ -119,10 +119,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 443,
+    "pendingCommits": 444,
     "lastCheckedUtc": "2026-12-16T14:47:28Z"
   },
-  "generatedUtc": "2026-12-16T14:48:02.0077091Z",
-  "sourceSha256": "B223EDF6A5DB98DE57BA9241D2DEDCFAC0B104556DCEBF827191F9C4C881D048",
+  "generatedUtc": "2026-12-16T14:49:38.4460563Z",
+  "sourceSha256": "7C5484393E18BF796532D7A38111289F9310BCBBAE5584A4C157D3877DAC872D",
   "staleAfterMinutes": 30
 }
