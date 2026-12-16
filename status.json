@@ -21,7 +21,7 @@
   },
   "agentOrderCounts": {
     "Claude Code": 857,
-    "Codex": 1614,
+    "Codex": 1615,
     "\u5176\u4ED6": 678
   },
   "usage": {
@@ -29,20 +29,20 @@
       "fiveHourRemainingPercent": 94,
       "weeklyRemainingPercent": 73,
       "fiveHourResetsUtc": "2026-12-16T18:25:24Z",
-      "weeklyResetsUtc": "2026-12-19T04:06:09Z",
-      "capturedUtc": "2026-12-16T14:04:31Z"
+      "weeklyResetsUtc": "2026-12-19T04:06:08Z",
+      "capturedUtc": "2026-12-16T14:06:40Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 80,
       "weeklyRemainingPercent": 45,
-      "capturedUtc": "2026-12-16T14:03:25Z"
+      "capturedUtc": "2026-12-16T14:06:19Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 95,
-      "fiveHourResetsUtc": "2026-12-16T18:59:58Z",
+      "fiveHourResetsUtc": "2026-12-16T19:06:25Z",
       "weeklyResetsUtc": "2026-12-20T02:37:58Z",
-      "capturedUtc": "2026-12-16T14:00:03Z"
+      "capturedUtc": "2026-12-16T14:06:29Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
@@ -56,7 +56,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 0,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -94,24 +94,13 @@
         "reviewing": 0,
         "waitingOwner": 20
       }
-    },
-    {
-      "category": "\u672A\u5206\u985E",
-      "shade": "dark",
-      "counts": {
-        "queued": 0,
-        "working": 1,
-        "waitingReview": 0,
-        "reviewing": 0,
-        "waitingOwner": 0
-      }
     }
   ],
   "gitSync": {
     "pendingCommits": 436,
-    "lastCheckedUtc": "2026-12-16T13:56:28Z"
+    "lastCheckedUtc": "2026-12-16T14:05:31Z"
   },
-  "generatedUtc": "2026-12-16T14:04:50.9363021Z",
-  "sourceSha256": "BBA90653F0CCCDB9E118685C277B0AB5DFCFBAF052478EA4F00B0141B8FE64E4",
+  "generatedUtc": "2026-12-16T14:07:20.2912924Z",
+  "sourceSha256": "9061459E78347A9A6B4C418D86735D56DA0BAF197DF43B66A621722FD9A57688",
   "staleAfterMinutes": 30
 }
