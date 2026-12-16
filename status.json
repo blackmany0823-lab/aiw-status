@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -14,7 +14,7 @@
   "lastSuccessfulSync": "UNKNOWN",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 6,
-    "\u5931\u6557": 1,
+    "\u5931\u6557": 2,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
     "\u7D50\u679C\u4E0D\u660E": 0
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 72,
       "fiveHourResetsUtc": "2026-12-16T18:25:24Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-16T17:23:56Z"
+      "capturedUtc": "2026-12-16T17:26:03Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 98,
@@ -42,7 +42,7 @@
       "weeklyRemainingPercent": 94,
       "fiveHourResetsUtc": "2026-12-16T21:10:12Z",
       "weeklyResetsUtc": "2026-12-20T02:37:58Z",
-      "capturedUtc": "2026-12-16T17:20:43Z"
+      "capturedUtc": "2026-12-16T17:25:50Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
@@ -100,7 +100,7 @@
     "pendingCommits": 472,
     "lastCheckedUtc": "2026-12-16T17:21:28Z"
   },
-  "generatedUtc": "2026-12-16T17:25:03.6527655Z",
-  "sourceSha256": "FC74CECCCECB28385715E54B0D963CB5393C8EB874F9D433218C7BAFB9D7FCD9",
+  "generatedUtc": "2026-12-16T17:26:31.1132162Z",
+  "sourceSha256": "9FA66FE36A030D9E81E05FB25320E0A87D1E8C61BA49905A98B90B9605338518",
   "staleAfterMinutes": 30
 }
