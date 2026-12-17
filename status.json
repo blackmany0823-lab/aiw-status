@@ -21,22 +21,22 @@
   },
   "agentOrderCounts": {
     "Claude Code": 857,
-    "Codex": 1669,
+    "Codex": 1670,
     "\u5176\u4ED6": 680
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 81,
+      "fiveHourRemainingPercent": 80,
       "weeklyRemainingPercent": 68,
       "fiveHourResetsUtc": "2026-12-17T04:25:34Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-17T03:38:42Z"
+      "capturedUtc": "2026-12-17T03:40:46Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 67,
       "weeklyRemainingPercent": 33,
       "fiveHourResetsUtc": "2026-12-17T05:30:00Z",
-      "capturedUtc": "2026-12-17T03:35:09Z"
+      "capturedUtc": "2026-12-17T03:40:41Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
@@ -48,7 +48,7 @@
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-17T03:36:08Z"
+      "capturedUtc": "2026-12-17T03:41:08Z"
     }
   },
   "projects": [
@@ -57,7 +57,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 113
@@ -106,13 +106,24 @@
         "reviewing": 0,
         "waitingOwner": 0
       }
+    },
+    {
+      "category": "\u672A\u5206\u985E",
+      "shade": "dark",
+      "counts": {
+        "queued": 0,
+        "working": 1,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
     }
   ],
   "gitSync": {
     "pendingCommits": 581,
     "lastCheckedUtc": "2026-12-17T03:32:27Z"
   },
-  "generatedUtc": "2026-12-17T03:39:26.3160372Z",
-  "sourceSha256": "8E1948F7E48F5F1D7868A92A6C3267F3D95DE03F0D5B2C0359F6FD4E00042209",
+  "generatedUtc": "2026-12-17T03:41:12.0041373Z",
+  "sourceSha256": "416A8323E194B04C7BFDC9B0269C305E0D5FAFA430F7FC383CF15D0F049C88AD",
   "staleAfterMinutes": 30
 }
