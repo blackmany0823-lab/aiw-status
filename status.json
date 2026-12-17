@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6709 2 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -13,7 +13,7 @@
   "githubSync": "UNKNOWN",
   "lastSuccessfulSync": "UNKNOWN",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 7,
+    "\u5B8C\u6210": 6,
     "\u5931\u6557": 0,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -21,16 +21,16 @@
   },
   "agentOrderCounts": {
     "Claude Code": 857,
-    "Codex": 1683,
+    "Codex": 1685,
     "\u5176\u4ED6": 680
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 100,
+      "fiveHourRemainingPercent": 99,
       "weeklyRemainingPercent": 67,
       "fiveHourResetsUtc": "2026-12-17T09:25:47Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-17T04:28:51Z"
+      "capturedUtc": "2026-12-17T04:29:54Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 63,
@@ -95,13 +95,35 @@
         "reviewing": 0,
         "waitingOwner": 20
       }
+    },
+    {
+      "category": "\u672A\u5206\u985E",
+      "shade": "dark",
+      "counts": {
+        "queued": 0,
+        "working": 1,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
+    },
+    {
+      "category": "\u672A\u5206\u985E",
+      "shade": "light",
+      "counts": {
+        "queued": 0,
+        "working": 1,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
     }
   ],
   "gitSync": {
     "pendingCommits": 590,
     "lastCheckedUtc": "2026-12-17T04:24:27Z"
   },
-  "generatedUtc": "2026-12-17T04:29:03.1618424Z",
-  "sourceSha256": "E083A4D78E8E33B7DDA3CA30A35F04604C823C95FE9AF79A2E6B0EA64CE94719",
+  "generatedUtc": "2026-12-17T04:30:10.6427281Z",
+  "sourceSha256": "541C7621E94FD668D17ED5E4D9AE98568C9E37C92E70C2EC8E1BEAFF1C3152C6",
   "staleAfterMinutes": 30
 }
