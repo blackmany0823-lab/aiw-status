@@ -13,42 +13,42 @@
   "githubSync": "UNKNOWN",
   "lastSuccessfulSync": "UNKNOWN",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 6,
-    "\u5931\u6557": 0,
+    "\u5B8C\u6210": 5,
+    "\u5931\u6557": 1,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
     "\u7D50\u679C\u4E0D\u660E": 1
   },
   "agentOrderCounts": {
     "Claude Code": 857,
-    "Codex": 1692,
+    "Codex": 1693,
     "\u5176\u4ED6": 680
   },
   "usage": {
     "openai": {
       "fiveHourRemainingPercent": 95,
       "weeklyRemainingPercent": 66,
-      "fiveHourResetsUtc": "2026-12-17T09:25:48Z",
-      "weeklyResetsUtc": "2026-12-19T04:06:09Z",
-      "capturedUtc": "2026-12-17T05:00:12Z"
+      "fiveHourResetsUtc": "2026-12-17T09:25:47Z",
+      "weeklyResetsUtc": "2026-12-19T04:06:08Z",
+      "capturedUtc": "2026-12-17T05:02:14Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 62,
+      "fiveHourRemainingPercent": 61,
       "weeklyRemainingPercent": 32,
       "fiveHourResetsUtc": "2026-12-17T05:30:00Z",
-      "capturedUtc": "2026-12-17T04:56:26Z"
+      "capturedUtc": "2026-12-17T05:02:22Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 94,
-      "fiveHourResetsUtc": "2026-12-17T09:56:02Z",
+      "fiveHourResetsUtc": "2026-12-17T10:02:01Z",
       "weeklyResetsUtc": "2026-12-20T02:37:58Z",
-      "capturedUtc": "2026-12-17T04:56:07Z"
+      "capturedUtc": "2026-12-17T05:02:06Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-17T04:56:30Z"
+      "capturedUtc": "2026-12-17T05:01:31Z"
     }
   },
   "projects": [
@@ -101,7 +101,7 @@
     "pendingCommits": 596,
     "lastCheckedUtc": "2026-12-17T04:58:30Z"
   },
-  "generatedUtc": "2026-12-17T05:00:46.9219066Z",
-  "sourceSha256": "B236DD598EBDAC6D32A0963BA39D114790CD2726DC32331C8245CCBEE548DD4F",
+  "generatedUtc": "2026-12-17T05:02:51.8308726Z",
+  "sourceSha256": "887B4B7B633EF469296280DD635250945783BA2B21104C975CF346DB3F32E37D",
   "staleAfterMinutes": 30
 }
