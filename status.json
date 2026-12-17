@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 2 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -13,7 +13,7 @@
   "githubSync": "UNKNOWN",
   "lastSuccessfulSync": "UNKNOWN",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 6,
+    "\u5B8C\u6210": 7,
     "\u5931\u6557": 0,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -21,7 +21,7 @@
   },
   "agentOrderCounts": {
     "Claude Code": 857,
-    "Codex": 1652,
+    "Codex": 1653,
     "\u5176\u4ED6": 680
   },
   "usage": {
@@ -30,13 +30,13 @@
       "weeklyRemainingPercent": 70,
       "fiveHourResetsUtc": "2026-12-17T04:25:34Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-17T02:09:37Z"
+      "capturedUtc": "2026-12-17T02:12:45Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 79,
       "weeklyRemainingPercent": 35,
       "fiveHourResetsUtc": "2026-12-17T05:30:00Z",
-      "capturedUtc": "2026-12-17T02:05:28Z"
+      "capturedUtc": "2026-12-17T02:12:04Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
@@ -48,7 +48,7 @@
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-17T02:05:44Z"
+      "capturedUtc": "2026-12-17T02:10:46Z"
     }
   },
   "projects": [
@@ -101,7 +101,7 @@
       "shade": "light",
       "counts": {
         "queued": 0,
-        "working": 2,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 0
@@ -112,7 +112,7 @@
     "pendingCommits": 565,
     "lastCheckedUtc": "2026-12-17T02:07:29Z"
   },
-  "generatedUtc": "2026-12-17T02:10:12.0275909Z",
-  "sourceSha256": "6416964F52A122CDA49143AAB78728ED520F786D6B60B58816D19C4F233656EC",
+  "generatedUtc": "2026-12-17T02:12:51.3335861Z",
+  "sourceSha256": "C0E8B0891B81E45E38C681F159BC405E6A2C30BC2B3CE50ED974ADD38FD958E8",
   "staleAfterMinutes": 30
 }
