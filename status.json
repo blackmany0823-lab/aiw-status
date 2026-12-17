@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
+    "\u73FE\u5728\uFF1A\u6709 2 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -13,7 +13,7 @@
   "githubSync": "UNKNOWN",
   "lastSuccessfulSync": "UNKNOWN",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 8,
+    "\u5B8C\u6210": 6,
     "\u5931\u6557": 0,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -21,7 +21,7 @@
   },
   "agentOrderCounts": {
     "Claude Code": 857,
-    "Codex": 1681,
+    "Codex": 1683,
     "\u5176\u4ED6": 680
   },
   "usage": {
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 67,
       "fiveHourResetsUtc": "2026-12-17T04:25:34Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-17T04:23:41Z"
+      "capturedUtc": "2026-12-17T04:24:43Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 64,
@@ -95,13 +95,35 @@
         "reviewing": 0,
         "waitingOwner": 20
       }
+    },
+    {
+      "category": "\u672A\u5206\u985E",
+      "shade": "dark",
+      "counts": {
+        "queued": 0,
+        "working": 1,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
+    },
+    {
+      "category": "\u672A\u5206\u985E",
+      "shade": "light",
+      "counts": {
+        "queued": 0,
+        "working": 1,
+        "waitingReview": 0,
+        "reviewing": 0,
+        "waitingOwner": 0
+      }
     }
   ],
   "gitSync": {
     "pendingCommits": 589,
-    "lastCheckedUtc": "2026-12-17T04:15:28Z"
+    "lastCheckedUtc": "2026-12-17T04:24:27Z"
   },
-  "generatedUtc": "2026-12-17T04:24:05.1347546Z",
-  "sourceSha256": "9B696C9E06787CF43BE850828ACBC4FBC6C32BC9E025F367C2F71F7403B4DA83",
+  "generatedUtc": "2026-12-17T04:25:11.4674557Z",
+  "sourceSha256": "1555FE63E5CBE757D8D68F0744A5DA9228BD37F39C8D757B441AB16C9E456BDF",
   "staleAfterMinutes": 30
 }
