@@ -21,16 +21,16 @@
   },
   "agentOrderCounts": {
     "Claude Code": 857,
-    "Codex": 1655,
+    "Codex": 1656,
     "\u5176\u4ED6": 680
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 90,
-      "weeklyRemainingPercent": 70,
+      "fiveHourRemainingPercent": 89,
+      "weeklyRemainingPercent": 69,
       "fiveHourResetsUtc": "2026-12-17T04:25:34Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-17T02:14:49Z"
+      "capturedUtc": "2026-12-17T02:16:58Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 79,
@@ -98,7 +98,7 @@
     },
     {
       "category": "\u672A\u5206\u985E",
-      "shade": "dark",
+      "shade": "light",
       "counts": {
         "queued": 0,
         "working": 1,
@@ -109,7 +109,7 @@
     },
     {
       "category": "\u672A\u5206\u985E",
-      "shade": "light",
+      "shade": "dark",
       "counts": {
         "queued": 0,
         "working": 1,
@@ -123,7 +123,7 @@
     "pendingCommits": 566,
     "lastCheckedUtc": "2026-12-17T02:15:29Z"
   },
-  "generatedUtc": "2026-12-17T02:15:55.6456329Z",
-  "sourceSha256": "2853709B9B6DB22A570A2B56E1FAB074B4A1152089D06189E7823202040CC222",
+  "generatedUtc": "2026-12-17T02:17:20.6106244Z",
+  "sourceSha256": "C4EC78003F3DFCAD0DD8A3D212CDE0CA7A1A3AF97A1C958DFAEFFD8EFDEA899D",
   "staleAfterMinutes": 30
 }
