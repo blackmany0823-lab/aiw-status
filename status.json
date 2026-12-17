@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -13,7 +13,7 @@
   "githubSync": "UNKNOWN",
   "lastSuccessfulSync": "UNKNOWN",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 6,
+    "\u5B8C\u6210": 7,
     "\u5931\u6557": 1,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -30,25 +30,25 @@
       "weeklyRemainingPercent": 66,
       "fiveHourResetsUtc": "2026-12-17T09:25:47Z",
       "weeklyResetsUtc": "2026-12-19T04:06:08Z",
-      "capturedUtc": "2026-12-17T08:24:52Z"
+      "capturedUtc": "2026-12-17T08:27:01Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 88,
       "weeklyRemainingPercent": 29,
       "fiveHourResetsUtc": "2026-12-17T11:40:00Z",
-      "capturedUtc": "2026-12-17T08:20:25Z"
+      "capturedUtc": "2026-12-17T08:26:55Z"
     },
     "agy": {
-      "fiveHourRemainingPercent": 98,
-      "weeklyRemainingPercent": 93,
+      "fiveHourRemainingPercent": 99,
+      "weeklyRemainingPercent": 94,
       "fiveHourResetsUtc": "2026-12-17T11:27:53Z",
       "weeklyResetsUtc": "2026-12-20T02:37:58Z",
-      "capturedUtc": "2026-12-17T08:20:29Z"
+      "capturedUtc": "2026-12-17T08:25:34Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-17T08:22:44Z"
+      "capturedUtc": "2026-12-17T08:27:44Z"
     }
   },
   "projects": [
@@ -98,10 +98,10 @@
     }
   ],
   "gitSync": {
-    "pendingCommits": 632,
+    "pendingCommits": 633,
     "lastCheckedUtc": "2026-12-17T08:23:28Z"
   },
-  "generatedUtc": "2026-12-17T08:25:31.9004562Z",
-  "sourceSha256": "06F4C78FF1B1D045C2EB343B82FD989DB5886EA5359F9D044701CF1D59467FFF",
+  "generatedUtc": "2026-12-17T08:27:47.9186502Z",
+  "sourceSha256": "26A8C6C63AEE7207A8B238E32A5CC24B26EC368C91BDF6DCDB43D79C9224A888",
   "staleAfterMinutes": 30
 }
