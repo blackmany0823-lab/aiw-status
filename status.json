@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 2 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6C92\u6709\u5DE5\u55AE\u5728\u8DD1",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -11,16 +11,16 @@
   "postman": "\u958B\u555F",
   "humanGatesPending": "UNKNOWN",
   "githubSync": "\u6210\u529F",
-  "lastSuccessfulSync": "2026-12-20 22:06",
+  "lastSuccessfulSync": "2026-12-20 22:09",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 4,
     "\u5931\u6557": 1,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
-    "\u7D50\u679C\u4E0D\u660E": 1
+    "\u7D50\u679C\u4E0D\u660E": 3
   },
   "agentOrderCounts": {
-    "Claude Code": 869,
+    "Claude Code": 870,
     "Codex": 1826,
     "\u5176\u4ED6": 737
   },
@@ -30,7 +30,7 @@
       "weeklyRemainingPercent": 84,
       "fiveHourResetsUtc": "2026-12-20T18:07:17Z",
       "weeklyResetsUtc": "2026-12-26T22:07:00Z",
-      "capturedUtc": "2026-12-20T14:08:24Z"
+      "capturedUtc": "2026-12-20T14:09:25Z"
     },
     "claude": {
       "fiveHourRemainingPercent": 94,
@@ -57,7 +57,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 117
@@ -95,24 +95,13 @@
         "reviewing": 0,
         "waitingOwner": 20
       }
-    },
-    {
-      "category": "\u672A\u5206\u985E",
-      "shade": "light",
-      "counts": {
-        "queued": 0,
-        "working": 1,
-        "waitingReview": 0,
-        "reviewing": 0,
-        "waitingOwner": 0
-      }
     }
   ],
   "gitSync": {
-    "pendingCommits": 0,
-    "lastCheckedUtc": "2026-12-20T14:08:42Z"
+    "pendingCommits": 1,
+    "lastCheckedUtc": "2026-12-20T14:09:40Z"
   },
-  "generatedUtc": "2026-12-20T14:08:45.1565875Z",
-  "sourceSha256": "A686319411334CA7D276BD81B1078090289F0A82CD8351FF34510ABF3C989EAD",
+  "generatedUtc": "2026-12-20T14:09:55.3244057Z",
+  "sourceSha256": "DFFDEB4B72E008BD0EE5C93C079688FE541F8EAB0A6EB1525A3351816335CC72",
   "staleAfterMinutes": 30
 }
