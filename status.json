@@ -14,29 +14,29 @@
   "lastSuccessfulSync": "UNKNOWN",
   "recentOrderStatusCounts": {
     "\u5B8C\u6210": 2,
-    "\u5931\u6557": 1,
+    "\u5931\u6557": 0,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
-    "\u7D50\u679C\u4E0D\u660E": 2
+    "\u7D50\u679C\u4E0D\u660E": 3
   },
   "agentOrderCounts": {
     "Claude Code": 889,
-    "Codex": 1879,
+    "Codex": 1880,
     "\u5176\u4ED6": 765
   },
   "usage": {
     "openai": {
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 73,
-      "fiveHourResetsUtc": "2026-12-22T20:17:30Z",
+      "fiveHourResetsUtc": "2026-12-22T20:21:54Z",
       "weeklyResetsUtc": "2026-12-26T22:07:00Z",
-      "capturedUtc": "2026-12-22T15:17:40Z"
+      "capturedUtc": "2026-12-22T15:22:05Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 82,
+      "fiveHourRemainingPercent": 81,
       "weeklyRemainingPercent": 26,
       "fiveHourResetsUtc": "2026-12-22T19:40:00Z",
-      "capturedUtc": "2026-12-22T15:15:07Z"
+      "capturedUtc": "2026-12-22T15:21:59Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
@@ -48,7 +48,7 @@
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-22T15:13:52Z"
+      "capturedUtc": "2026-12-22T15:18:52Z"
     }
   },
   "projects": [
@@ -68,7 +68,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 0,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 14
@@ -101,7 +101,7 @@
       "shade": "dark",
       "counts": {
         "queued": 0,
-        "working": 2,
+        "working": 1,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 0
@@ -112,7 +112,7 @@
     "pendingCommits": 14,
     "lastCheckedUtc": "2026-12-22T15:16:29Z"
   },
-  "generatedUtc": "2026-12-22T15:18:50.2946266Z",
-  "sourceSha256": "1A56CCDA7F968AFC27D3F5AE775598365EE05F1AE20134F29E563DFD54C1BAB1",
+  "generatedUtc": "2026-12-22T15:22:42.3406278Z",
+  "sourceSha256": "E95416968CE800F1A41A90C8999BF326B5998F6B712126199258CFB4EE6195A5",
   "staleAfterMinutes": 30
 }
