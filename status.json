@@ -2,7 +2,7 @@
   "readOnly": true,
   "parseStatus": "OK",
   "plainLines": [
-    "\u73FE\u5728\uFF1A\u6709 2 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
+    "\u73FE\u5728\uFF1A\u6709 1 \u5F35\u5DE5\u55AE\u6B63\u5728\u8655\u7406",
     "\u5361\u4F4F\uFF1A\u6C92\u6709",
     "\u8981\u4F60\u505A\u7684\u4E8B\uFF1A\u6C92\u6709"
   ],
@@ -13,7 +13,7 @@
   "githubSync": "UNKNOWN",
   "lastSuccessfulSync": "UNKNOWN",
   "recentOrderStatusCounts": {
-    "\u5B8C\u6210": 2,
+    "\u5B8C\u6210": 3,
     "\u5931\u6557": 0,
     "\u9700\u8981 Owner": 0,
     "\u9032\u884C\u4E2D": 0,
@@ -26,29 +26,29 @@
   },
   "usage": {
     "openai": {
-      "fiveHourRemainingPercent": 100,
+      "fiveHourRemainingPercent": 99,
       "weeklyRemainingPercent": 73,
       "fiveHourResetsUtc": "2026-12-22T20:22:06Z",
       "weeklyResetsUtc": "2026-12-26T22:07:00Z",
-      "capturedUtc": "2026-12-22T15:26:25Z"
+      "capturedUtc": "2026-12-22T15:29:37Z"
     },
     "claude": {
-      "fiveHourRemainingPercent": 81,
+      "fiveHourRemainingPercent": 79,
       "weeklyRemainingPercent": 26,
       "fiveHourResetsUtc": "2026-12-22T19:40:00Z",
-      "capturedUtc": "2026-12-22T15:21:59Z"
+      "capturedUtc": "2026-12-22T15:28:55Z"
     },
     "agy": {
       "fiveHourRemainingPercent": 100,
       "weeklyRemainingPercent": 94,
-      "fiveHourResetsUtc": "2026-12-22T20:14:54Z",
+      "fiveHourResetsUtc": "2026-12-22T20:28:43Z",
       "weeklyResetsUtc": "2026-12-27T02:37:58Z",
-      "capturedUtc": "2026-12-22T15:15:06Z"
+      "capturedUtc": "2026-12-22T15:28:54Z"
     },
     "copilot": {
       "monthlyRemainingPercent": 0,
       "monthlyResetsUtc": "2027-01-01T00:00:00Z",
-      "capturedUtc": "2026-12-22T15:23:53Z"
+      "capturedUtc": "2026-12-22T15:28:54Z"
     }
   },
   "projects": [
@@ -68,7 +68,7 @@
       "shade": "medium",
       "counts": {
         "queued": 0,
-        "working": 1,
+        "working": 0,
         "waitingReview": 0,
         "reviewing": 0,
         "waitingOwner": 14
@@ -101,7 +101,7 @@
     "pendingCommits": 15,
     "lastCheckedUtc": "2026-12-22T15:25:48Z"
   },
-  "generatedUtc": "2026-12-22T15:27:36.7184268Z",
-  "sourceSha256": "F2D9B10266467569FEFDAA539AE5B566FFA33530BF54897EC1802401F02C3F72",
+  "generatedUtc": "2026-12-22T15:30:50.5198251Z",
+  "sourceSha256": "07B434BB7F910E55364C1A90C900A4C45B9690B721E3EE634E40F6221B06C0DA",
   "staleAfterMinutes": 30
 }
